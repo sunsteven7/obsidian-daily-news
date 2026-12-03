@@ -1,8 +1,8 @@
 ---
 type: daily-news
-date: 2026-12-03
+date: 2026-12-04
 generated: true
-generated_at: 2026-12-03T04:18:57+08:00
+generated_at: 2026-12-04T07:56:47+08:00
 categories:
   - finance
   - tech-ai
@@ -24,129 +24,129 @@ tags:
 > <small>NYTimes Business · 国际 · 21:29 · `可能需订阅`</small>
 > Mr. Buffett left behind a legacy centered on investing, capitalism with a conscience and philanthropy.
 >
-> **2. [Anthropic shakes off post-IPO slump to surpass debut opening price - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)**
+> **2. [Anthropic hits record high as post-IPO slump fades - Reuters](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5)**
+> <small>Reuters · 国际 · 00:48</small>
+> Anthropic hits record high as post-IPO slump fades Reuters
+>
+> **3. [Anthropic shakes off post-IPO slump to surpass debut opening price - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxNTzhBOUdfbTNUTWdNWW9hanpQRXZrVjk5TEh4LTdaSXRmMTRjRWY0MFpDUkhWV0JhQnhlS2tPdHFOMzVPajNQSEU5QTJ3SWhmbkIzc3h3eF9IUFpLcnlSLXVCenh5YmlrWEQ4TmNiUGoyNndob3NMbEpsVFBqSVQyRTBWdkNGbFV1MXpZTU5UM3FjRlhzdkx6b1JobFZ4WV8xcm1EX1VseUpKNm90TUVZc0dzNklBRnRYYmJPQ0Y3dTlLamd1aFE?oc=5)**
 > <small>Reuters · 国际 · 04:09</small>
 > Anthropic shakes off post-IPO slump to surpass debut opening price Reuters
 >
-> **3. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html)**
+> **4. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html)**
 > <small>CNBC Finance · 国际 · 21:33</small>
 > The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.
 >
-> **4. [The bull market has a new problem. The 'smart money' is selling](https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html)**
+> **5. [The bull market has a new problem. The 'smart money' is selling](https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html)**
 > <small>CNBC Finance · 国际 · 22:15</small>
 > Companies are shifting from share buybacks to stock issuance, adding new supply. Anthropic’s $81 billion IPO puts that demand to the test.
 >
-> **5. [美元兑日元汇率再度冲击160关口 日本央行12月加息箭在弦上？|全球瞭望 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5xclY3ZzNYVWhjczBXRTVncHNjeFNJLWdidzRCWmRxdkk5M19Md2NwRTB5aWN5cGg2ZFZVZDZ4WXNsNVlxb0trZC1YUHlMQVktbjUwTA?oc=5)**
-> <small>第一财经 · 国内 · 16:25</small>
-> 美元兑日元汇率再度冲击160关口 日本央行12月加息箭在弦上？|全球瞭望 第一财经
+> **6. [Trump Said Fed Chairman Called Him to Laud Strong Economy](https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html)**
+> <small>NYTimes Business · 国际 · 05:13 · `可能需订阅`</small>
+> The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.
 >
-> **6. [Warren Buffett Wanted Most People Investing in Index Funds](https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html)**
-> <small>NYTimes Business · 国际 · 08:31 · `可能需订阅`</small>
-> Warren Buffett had a knack for buying stocks that outperformed market indexes. That doesn’t mean he wanted you to try to do the same thing.
+> **7. [西安市住房贷款发放政策引争议 住建局与金融监管如何加强沟通？ - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBnQmdQQ05DeHN4WDFVczE5cHRORnhfT1hEY2d1N0ZaVHJ4emoybmo5a0t3X0RyM1RfZlVXemZFNi1nTGZGSmhYNDlhRzdlQ3JaR2J4SHFpYW9NVDc5WU9ueDBn?oc=5)**
+> <small>财新 · 国内 · 17:30</small>
+> 西安市住房贷款发放政策引争议 住建局与金融监管如何加强沟通？ 财新
 >
-> **7. [机构策略：五大积极因素决定中国资本市场配置价值将持续凸显｜有看投 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jQ0lvcXlzNUtLSVNkV2JqTlF4T1FyTjZWaGpJVkpLMUlNRjZrQXhUREdHRnlYUTcxcUFQZVRvM3E5cjYzcl9ucnZUcmFKckY0VEtlbQ?oc=5)**
-> <small>第一财经 · 国内 · 14:31</small>
-> 机构策略：五大积极因素决定中国资本市场配置价值将持续凸显｜有看投 第一财经
+> **8. [潘功胜：人工智能正成为央行关注的重要宏观变量 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YX2NZeGIzZjIya2dtRFpIRVZ3WmtNUVJmM2lJVldsTUZaaVBaOTlqWnVvTEozbW1LbjU2WG5kMnRvQ1k3VnoxMURtNGVfRmpWa0tv?oc=5)**
+> <small>第一财经 · 国内 · 14:55</small>
+> 潘功胜：人工智能正成为央行关注的重要宏观变量 第一财经
 >
-> **8. [资产荒新解：股与债思辨 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXWlp4UTJIUURNclNTN1ZzMGVXMWMwLTdkb3NNTWd4N3JZSHBoQW9wYmFQaE9CcTFxYlFpYS0wUmdIcEQ2My0zWFZWNUFTU2dpVG1rT2tsYWRCREdkaW1aN0Z3?oc=5)**
-> <small>财新 · 国内 · 13:19</small>
-> 资产荒新解：股与债思辨 财新
+> **9. [“无感借贷”整改不到位 30余家平台和支付机构被自律约谈 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aTFJMZnJIa1Y3MF9JSG1UaTgzVUgxeC1lZm52dE9OaVVHTXZZaWdscU5oeC15NjIyb2djTnNhdmRvZHZFTk1qc3lPWHBlaHNKaG4wTk8zWVB2WG82cjNfOEFR?oc=5)**
+> <small>财新 · 国内 · 07:07</small>
+> “无感借贷”整改不到位 30余家平台和支付机构被自律约谈 财新
 >
-> **9. [职能边界与利益冲突治理：《金融法》草案二审稿观察 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zUG5zSkxiR2RjMTlnQ0Z1eWhHQ0JROURFOE50azA1b0wycTFYaUFmb3FvRnhlZDBESzE3aWlQQ1ZXQTgzRFRuRmlibllFM2JKcDNwRFhRNWIxSHhBQkQzMlZB?oc=5)**
-> <small>财新 · 国内 · 18:54</small>
-> 职能边界与利益冲突治理：《金融法》草案二审稿观察 财新
->
-> **10. [Financial Services Roundup: Market Talk - WSJ](https://news.google.com/rss/articles/CBMiggFBVV95cUxPNnYzeE13QU9Wd040dkVqc3hXR3J4c2JkdDgxa2llRTc1LVlTT0dQY29Dc2NPQ0pOVk9nM0cyc1BSUUd5ZFlkVVkyTllOdFFaMXJldmwzSjlXcTBTNTNBSkpVeXhJUnBDYi1mREZxdGVMRmcydExUbHUzMHRMcmtWXy13?oc=5)**
-> <small>WSJ · 国际 · 01:26 · `可能需订阅`</small>
-> Financial Services Roundup: Market Talk WSJ
+> **10. [央行与IMF联手聚焦AI，金融支持科技创新再升级 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oYzBSNGhHTnp6TnJoR2dtWXdqNmVJVGVXX09NdlpEM05wVWE0ZXRQdW1ua1BheGNJbGdhMGFFMk04QUQyTGhRVU8zejBLc0JRRkVjbQ?oc=5)**
+> <small>第一财经 · 国内 · 18:48</small>
+> 央行与IMF联手聚焦AI，金融支持科技创新再升级 第一财经
 >
 
 > [!example] 科技 / AI
-> 10/10 · 国内 2 / 国际 8
+> 10/10 · 国内 3 / 国际 7
 >
-> **1. [Here’s what you need to know about AI’s potential threat to encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)**
-> <small>MIT Technology Review · 国际 · 00:40</small>
-> MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mat…
+> **1. [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)**
+> <small>MIT Technology Review · 国际 · 22:00</small>
+> The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine dis…
 >
-> **2. [Roundtables: What’s Working, What’s Changing, What’s Next in 2027](https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)**
-> <small>MIT Technology Review · 国际 · 18:00</small>
-> Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior…
+> **2. [Building for two complementary modes of AI work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)**
+> <small>MIT Technology Review · 国际 · 22:00</small>
+> To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies…
 >
-> **3. [观势｜英伟达暂停东南亚供货 AI服务器及数据中心建设失速 - 财新](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56OXYxWXE2MXU1YWgxOEJXVkhBRm9LeWxPR0xSRk1pTlh1ZFBBcTh5TFhLXy1qcXV1OHA1QWpFdTZqSW54RWZPWXl3TC1RLUtqQkJQc0RrU1dKdERkdXdESldpUEpzck0?oc=5)**
-> <small>财新 · 国内 · 16:54</small>
-> 观势｜英伟达暂停东南亚供货 AI服务器及数据中心建设失速 财新
+> **3. [Huang explains why Nvidia banned Megaspeed in June 2025](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)**
+> <small>TechCrunch · 国际 · 00:40</small>
+> Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.
 >
-> **4. [Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5)**
+> **4. [OpenAI slapped with a human rights complaint over its climate pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)**
+> <small>The Verge · 国际 · 04:22</small>
+> OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that O…
+>
+> **5. [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)**
+> <small>TechCrunch · 国际 · 03:52</small>
+> Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.
+>
+> **6. [Anthropic says mathematical find raises questions about some forms of post-quantum encryption - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5)**
 > <small>Reuters · 国际 · 15:34</small>
 > Anthropic says mathematical find raises questions about some forms of post-quantum encryption Reuters
 >
-> **5. [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)**
-> <small>TechCrunch · 国际 · 22:00</small>
-> By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time.
+> **7. [Silicon Valley, is this your king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)**
+> <small>The Verge · 国际 · 07:34</small>
+> You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deal…
 >
-> **6. [Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents](https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/)**
-> <small>TechCrunch · 国际 · 21:00</small>
-> Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research.
+> **8. [大模型天才，集体转向机器人 - 36氪](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuU0l5cDN1a3BSTVJSMlM2MUYydFZwUW5HTUxqYmw2QmIxSFNZMHd1R1ItRW5RQ2U2aGxBMm5oUDhFajdOSFhFbmc2TGZ5NmM?oc=5)**
+> <small>36氪 · 国内 · 18:20</small>
+> 大模型天才，集体转向机器人 36氪
 >
-> **7. [AI encryption scare ebbs, but new security fears emerge - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxOVTUteFVvUWpubHpkU0ZSNm9kWnY1ellHWkVmOWpHQk9rcVJUNnBiZ0ZsV2dRbFczTWdGWlpybEhYcFhDYl90c2VDN3ZnbmZIVC0yc043LTJBUkhGWDYxMHFSRERzZE5icjRIRGFuXzhmVVBOa25ueS1TcGk4dXNWVjRqOXpzVXhvUmFvYU1JWXRfQ3pDUm1McjR1TXY3LVprMi0yUUxR?oc=5)**
-> <small>Reuters · 国际 · 06:34</small>
-> AI encryption scare ebbs, but new security fears emerge Reuters
+> **9. [黄仁勋接受9小时美众议院闭门质询 称英伟达遵守所有美国相关法规 - 财新](https://news.google.com/rss/articles/CBMiakFVX3lxTFBIbUdBWURKUU0xQl9sLWtrdzNBUk02Ry1VSjZoUHBLalJnaC12Q1FxaUUwU0g4bUVNbWNac0t0NnhGU1kybnl4c0YyVTZoSkRUNTJDZVNYLURaeFlTZUdncnR0VFJ5elpPd3c?oc=5)**
+> <small>财新 · 国内 · 07:27</small>
+> 黄仁勋接受9小时美众议院闭门质询 称英伟达遵守所有美国相关法规 财新
 >
-> **8. [Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors](https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html)**
-> <small>NYTimes Technology · 国际 · 00:43 · `可能需订阅`</small>
-> Tim Teter, Nvidia’s general counsel for almost a decade, is at the center of a growing cloud of scrutiny around the company.
->
-> **9. [OpenAI’s Nonprofit Becomes Largest U.S. Charity, With $167 Billion](https://www.nytimes.com/2026/12/01/technology/openai-foundation-largest-charity.html)**
-> <small>NYTimes Technology · 国际 · 13:22 · `可能需订阅`</small>
-> A tax filing revealed the most recent value of the OpenAI Foundation’s assets, including its stake in the artificial intelligence lab.
->
-> **10. [专栏｜数据中心减速带来曙光 - 财新周刊](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NelZCQUFzU1FvUTFXREtkbmdZQ1N3YXNCakJzeTVkUmo2SjhXZmJGU1NJdjNJQXNwU2liOFAwaGRFTURwWWgyM1A2LTBuUGExMGk1V0Q5N3RGZjY5c0lyUw?oc=5)**
-> <small>财新周刊 · 国内 · 16:15 · `可能需订阅`</small>
-> 专栏｜数据中心减速带来曙光 财新周刊
+> **10. [MakeMeDemo 用 AI 一键生成产品演示 - 36氪](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kRXRsVGRpVEkwZEtnU0dSM1BEb3dhUUtFTzc3bFFreGl4cXZBRmlPMUdXdXd6SVoyRllWdzFrbG5qc2ItNW1wdUdSaWZZNDZV?oc=5)**
+> <small>36氪 · 国内 · 17:48</small>
+> MakeMeDemo 用 AI 一键生成产品演示 36氪
 >
 
 > [!tip] 私募股权 / 投资市场
 > 10/10 · 国内 4 / 国际 6
 >
-> **1. [晟联科完成超亿元战略融资 - 投中网](https://news.google.com/rss/articles/CBMibkFVX3lxTE5RdWpTclRGUFhQNkROWlJzM21XaW1NdnI3N2F4d012aVZVNVhnT2lzbnB1TFNjY1J4bk1WM3BZanYyLXBrZzhuYTE1LXBMM3dGR2dXbWJkY09INFVPc2dmdTFFTzRaSldZZExBVkln?oc=5)**
+> **1. [Harris Williams taps APG private equity veteran Ragazzo to bolster fund placement business](https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/harris-williams-taps-apg-private-equity-veteran-ragazzo-to-bolster-fund-placement-business.html)**
+> <small>AltAssets · 国际 · 18:56</small>
+> Investment bank Harris Williams has brought in former APG Asset Management senior portfolio manager Christopher Ragazzo to help expand its primary fund placement business. The post Harris Williams taps APG private equity veteran Ragazzo to…
+>
+> **2. [YFM attracts first overseas institutional LPs through record £180m buyout fundraise](https://www.altassets.net/private-equity-news/by-region/europe-by-region/western-europe-europe-by-region/united-kingdom-western-europe-europe-by-region/yfm-attracts-first-overseas-institutional-lps-through-record-180m-buyout-fundraise.html)**
+> <small>AltAssets · 国际 · 18:25</small>
+> Veteran UK private equity house YFM Equity Partners has attracted institutional investors from outside the UK for the first time through the £180m hard cap close of its fourth buyout fund. The post YFM attracts first overseas institutional…
+>
+> **3. [晟联科完成超亿元战略融资 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE40RGlSb0RFdWpJVEU2QWlKdFVhMzhBY0RCZ2VrWDVaYjhfeUxGbmJFaDlvQ1V5c2sza0tJeE00bG9kenFqTWlfcDRMeDJ1elM2N0VvNmpfenRCWU9fbjc1YXZSLUdXc19GTnRZ?oc=5)**
 > <small>投中网 · 国内 · 14:01</small>
 > 晟联科完成超亿元战略融资 投中网
 >
-> **2. [光象科技完成数亿元 Pre-A 轮融资 - 投中网](https://news.google.com/rss/articles/CBMibkFVX3lxTE94ZS1VS28tVW55N1ExLVFYaTB5eEh2dlJfazVEOHBjS004RnFIYVU1bWRzNVN1cUN0UWNhTTdtNjVydUVMZTNWRVNXMFZxUDNhdkoxbExpbmpHMHd0ZzNvMVJVS3V1WnNWcnBwNXF3?oc=5)**
-> <small>投中网 · 国内 · 13:48</small>
-> 光象科技完成数亿元 Pre-A 轮融资 投中网
->
-> **3. [Cubera collects €335m for new fund of funds, secondaries vehicle](https://www.altassets.net/private-equity-news/by-region/europe-by-region/western-europe-europe-by-region/norway-western-europe-europe-by-region/100211148.html)**
-> <small>AltAssets · 国际 · 17:37</small>
-> Nordic fund of funds and secondaries private equity specialist Cubera has raised €335m for its latest vehicle, in line with the total collected for its predecessor vehicle last year. The post Cubera collects €335m for new fund of funds, se…
->
 > **4. [Japan's low-return supermarkets are tantalising to private equity - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVFEMzU3eGM1aGZidmx2Wk05NzdmVlNtQWliZXBPTFlHR0FMNFhVT0s5T2xJUi01QmIxTWV1dnN4RDAwQ0tQTHRwOE5oUFRZZE12RDczbDZrdGFXdkRZT19Vc3A3MjFicWVzc3ZIQnc0TE0tUm80U3RSNEZTdW41MHNzQlNkNzNXb0hIMnFJamJ5LTRXZm9EOG40OHhJV29JRmZobG1UdWh0bXVVU2Y5SDlIcmxNZGpy?oc=5)**
-> <small>Reuters · 国际 · 10:28</small>
+> <small>Reuters · 国际 · 00:44</small>
 > Japan's low-return supermarkets are tantalising to private equity Reuters
 >
-> **5. [美的资本领投|晟联科完成超亿元战略融资，全球巨头背景团队加速国产高速互联芯片量产落地 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1eU0zX0tVRl9INGlLVkJaNW1iUWd0bE96S1A2MzJzYVY1c0k2S1R2dGZROEg4Qm5xQnVNWWlPckdLb2F4WTdZVGNGdzd5Zw?oc=5)**
+> **5. [KKR CEOs Near $1.4 Billion Payday as They Push Firm Beyond Private Equity - Bloomberg](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajZjamN4N19WRlZjWU4wOV9xdlRSTFZaUUJ0NHJKNHYwTE1DZmFBcmlZMG5TU1JkRzBzVHJHTHVmZzNoM3lVRG5Gd21sVVFXbS1rNVR4OG53bWIzWGhPeUFvWmZNbVhQVWFwdHBhOUpmM0s0YVNhcF8xeno0azFNN1lRWTdoWFNSa1BkM2xPM1JxNVgzenlZSHMtMUtIQm9UWGNPcE4yQUZNdlRSQ3o3ZGxpd3RhUmhuWTl2NXpBT2hiUQ?oc=5)**
+> <small>Bloomberg · 国际 · 19:30 · `可能需订阅`</small>
+> KKR CEOs Near $1.4 Billion Payday as They Push Firm Beyond Private Equity Bloomberg
+>
+> **6. [美的资本领投|晟联科完成超亿元战略融资，全球巨头背景团队加速国产高速互联芯片量产落地 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFA1eU0zX0tVRl9INGlLVkJaNW1iUWd0bE96S1A2MzJzYVY1c0k2S1R2dGZROEg4Qm5xQnVNWWlPckdLb2F4WTdZVGNGdzd5Zw?oc=5)**
 > <small>36氪 · 国内 · 14:52</small>
 > 美的资本领投|晟联科完成超亿元战略融资，全球巨头背景团队加速国产高速互联芯片量产落地 36氪
 >
-> **6. [Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWwxdEJ5djJ6a3JfMTdySVV3b1EwVmRRUHc1dWw4eU1iV25WZ1JJSUJJYmlUQ1dVS2VSd3NTd3M1OTNjanlVdHE3Q1NUbmk2NGZyRUdvWW40WjJNOGhrNlJnX0FBc2xuS3BkY3EtVFM5MUlLWF9GQXhjaFU2aDA4T3F4UmE?oc=5)**
-> <small>Financial Times · 国际 · 13:00 · `可能需订阅`</small>
+> **7. [Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWwxdEJ5djJ6a3JfMTdySVV3b1EwVmRRUHc1dWw4eU1iV25WZ1JJSUJJYmlUQ1dVS2VSd3NTd3M1OTNjanlVdHE3Q1NUbmk2NGZyRUdvWW40WjJNOGhrNlJnX0FBc2xuS3BkY3EtVFM5MUlLWF9GQXhjaFU2aDA4T3F4UmE?oc=5)**
+> <small>Financial Times · 国际 · 13:01 · `可能需订阅`</small>
 > Private equity industry ‘grew too fast’ on low rates, says GTCR’s Roche Financial Times
 >
-> **7. [AI disruption prompts US law firms to delay private equity deals - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5)**
+> **8. [AI disruption prompts US law firms to delay private equity deals - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5)**
 > <small>Financial Times · 国际 · 13:14 · `可能需订阅`</small>
 > AI disruption prompts US law firms to delay private equity deals Financial Times
 >
-> **8. [Buyout Fund Rookies Outrun Flagging Giants - Bloomberg.com](https://news.google.com/rss/articles/CBMinAFBVV95cUxQWjhXRVdnZXc1RUQ5QVBfU3VLeEhNQTZURVVLRzN2OGhTQ1lvakJ3UHVpVUhCNzhhUXB0ZTVrd2tJa05PTFhYb1EwNnV5NUluallkeXdHWW1iMG1kOFRBMUV1bkRnWjNZbkIyY25rbHF5REFQYzNBemlSa1EwT2VhLVhYbWIzRzRWTGxiQ2JVd1BtSnNaMUozRDJfN1E?oc=5)**
-> <small>Bloomberg.com · 国际 · 20:29 · `可能需订阅`</small>
-> Buyout Fund Rookies Outrun Flagging Giants Bloomberg.com
->
-> **9. [Kindred Ventures more than doubles flagship fundraising target with $500m Fund V](https://www.altassets.net/private-equity-news/by-news-type/fund-news/funds-in-market/kindred-ventures-more-than-doubles-flagship-fundraising-target-with-500m-fund-v.html)**
-> <small>AltAssets · 国际 · 17:54</small>
-> San Francisco-based venture capital firm Kindred Ventures is looking to more than double the size of its flagship investment fund, just months after unveiling $355m of fresh capital across its early-stage and growth investment strategies.…
->
-> **10. [苔源MossCode完成数亿元Pre-A轮融资，聚焦运动穿戴与个人健康Agent领域 - 投资界](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NU3Z2eXJDTE5fTmVQV1hORF9LUFZzUnJKUlE2SDhTU0ZqSEEteDB6OFlVSVdoX3BnR0VzdXFsMmkxWlA5Y3ktWEp0V05PcXNTTHdLU0JR?oc=5)**
+> **9. [苔源MossCode完成数亿元Pre-A轮融资，聚焦运动穿戴与个人健康Agent领域 - 投资界](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NU3Z2eXJDTE5fTmVQV1hORF9LUFZzUnJKUlE2SDhTU0ZqSEEteDB6OFlVSVdoX3BnR0VzdXFsMmkxWlA5Y3ktWEp0V05PcXNTTHdLU0JR?oc=5)**
 > <small>投资界 · 国内 · 13:07</small>
 > 苔源MossCode完成数亿元Pre-A轮融资，聚焦运动穿戴与个人健康Agent领域 投资界
+>
+> **10. [晟联科完成超亿元战略融资，美的资本领投 - 投资界](https://news.google.com/rss/articles/CBMiVkFVX3lxTE83TXhjNU1vRDFKQzFzdzNXQUxKakxYUVFnZ1hMbEJ6VHU5bWI1M2F4YzVudmMyZ2pDRVh0WWxOOEVaNm5UcnQxZ1drSkRTcWhHbkE5THdB?oc=5)**
+> <small>投资界 · 国内 · 10:49</small>
+> 晟联科完成超亿元战略融资，美的资本领投 投资界
 >
 
 > [!warning] 抓取失败但不影响成稿的来源
