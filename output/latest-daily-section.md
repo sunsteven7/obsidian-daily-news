@@ -8,13 +8,13 @@
 > [!quote] 财经 / 金融
 > 10/10 · 国内 4 / 国际 6
 >
-> **1. [OpenAI trails internal fourth-quarter revenue targets, WSJ reports - Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5)**
-> <small>Reuters · 国际 · 15:08</small>
-> OpenAI trails internal fourth-quarter revenue targets, WSJ reports Reuters
->
-> **2. [Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5)**
+> **1. [Anthropic secures Nasdaq 100 spot after volatile post-IPO ride - Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMmI3T3k2QmFTdU0zRXl0dXRZUjhuYjNPdWRvYUw3RWRZZ2VEbEFsSDJCaDNWODNnYTlMeF9ia1FBdXlxUmd0eUUwS1ZwMFpBdGVpTEVTUXhfZjRvTzNoSGh6X3dzLW9wYnAzNDNyU0I4OWlpQmxVVktHMUJNbld3cS1mWWdGNmNfdkZTc0ZiSzFSbFBQUnJoc2FxMFNKQjhVRVBXNWJFRzNrRWc?oc=5)**
 > <small>Reuters · 国际 · 14:16</small>
 > Anthropic secures Nasdaq 100 spot after volatile post-IPO ride Reuters
+>
+> **2. [Anthropic hits record high as post-IPO slump fades - Reuters](https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ3BKSjRrQXVkWDNYd3N5YmRCVUYzOURTX3lob0V1TmxZY0NzZ3llV1lSNHhFbmF4eEpCakVoQklhZk9jUFN0a2gzMnlzUG1kTk1FOC01QThweXdYQ1M0aExsbUplNk5xbUR0MjlHRmp2WHdfZnd4cnprMHFYUGpBR3NiS3hUVnlXeVRQVTdFSVpKV0c0aGo1VVl3?oc=5)**
+> <small>Reuters · 国际 · 00:48</small>
+> Anthropic hits record high as post-IPO slump fades Reuters
 >
 > **3. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html)**
 > <small>CNBC Finance · 国际 · 21:33</small>
@@ -40,9 +40,9 @@
 > <small>财新 · 国内 · 17:30</small>
 > 西安市住房贷款发放政策引争议 住建局与金融监管如何加强沟通？ 财新
 >
-> **9. [宽基指数样本调整在即 科技行业多股调入 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5SWTR1bU9QYXIxZE11RTJJdTl3SnRKbzJkbnNIczF6ZS1mcG1fY0VOeEJMQ2lKdkM3dmlVWklkY3lCUXpwWEpZMDJwRkdZTVlQTll3ZXZKMkoxb3JPZnQyUXF3?oc=5)**
-> <small>财新 · 国内 · 11:36</small>
-> 宽基指数样本调整在即 科技行业多股调入 财新
+> **9. [从“重整第一房企”到退市倒计时 金科为何走不出重生之困 - 财新](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LQ3JmU0xiaFBBSFpucld6Y0xsc2dzbU1aRUlnTXNGVndFSHRwSjVxbDV1UkxBS0ZMWnEtaFZ6ekdKbmUwX0RMVmVrTldUSC1JN0VlYTZpa2xNTUpwY1MwbQ?oc=5)**
+> <small>财新 · 国内 · 23:18</small>
+> 从“重整第一房企”到退市倒计时 金科为何走不出重生之困 财新
 >
 > **10. [央行与IMF联手聚焦AI，金融支持科技创新再升级 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oYzBSNGhHTnp6TnJoR2dtWXdqNmVJVGVXX09NdlpEM05wVWE0ZXRQdW1ua1BheGNJbGdhMGFFMk04QUQyTGhRVU8zejBLc0JRRkVjbQ?oc=5)**
 > <small>第一财经 · 国内 · 18:55</small>
@@ -68,25 +68,25 @@
 > <small>NYTimes Technology · 国际 · 01:15 · `可能需订阅`</small>
 > Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.
 >
-> **5. [In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)**
-> <small>TechCrunch · 国际 · 09:29</small>
-> Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."
+> **5. [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
+> <small>TechCrunch · 国际 · 04:22</small>
+> OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
 >
-> **6. [OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)**
-> <small>TechCrunch · 国际 · 08:14</small>
-> Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.
+> **6. [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)**
+> <small>The Verge · 国际 · 03:52</small>
+> OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The com…
 >
-> **7. [TSMC breaks ground on fifth Arizona chipmaking plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)**
-> <small>The Verge · 国际 · 06:57</small>
-> Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Co…
+> **7. [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
+> <small>TechCrunch · 国际 · 00:45</small>
+> Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
 >
-> **8. [领跑大模型记忆赛道：MemoraX AI 郝建业谈落地瓶颈，斩获 36氪 WISE2026 双料大奖 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zOFdOQ2ZzdmJIZ1NOUlo2c21lNm1HMU5lYnhKelBuampSYjNvcTlzREEzSm5UZzdZeGVnMTVaVGlHM1E3dGZiazhEd0x3dw?oc=5)**
-> <small>36氪 · 国内 · 19:53</small>
-> 领跑大模型记忆赛道：MemoraX AI 郝建业谈落地瓶颈，斩获 36氪 WISE2026 双料大奖 36氪
+> **8. [大模型天才，集体转向机器人 - 36氪](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuU0l5cDN1a3BSTVJSMlM2MUYydFZwUW5HTUxqYmw2QmIxSFNZMHd1R1ItRW5RQ2U2aGxBMm5oUDhFajdOSFhFbmc2TGZ5NmM?oc=5)**
+> <small>36氪 · 国内 · 18:20</small>
+> 大模型天才，集体转向机器人 36氪
 >
-> **9. [Chamberlain is giving itself a permanent license to your data and may use it to train AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)**
-> <small>The Verge · 国际 · 11:41</small>
-> Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes w…
+> **9. [How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
+> <small>The Verge · 国际 · 22:09</small>
+> We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical…
 >
 > **10. [AI算力开始向光转移 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE50ajB3dWhIdlpKMW5oeS04MFBwbmxZME1pNFUtU0JwWDZGdFNOYnEtQng2RDdDUVdtX2ZvODNpRnp0djNJN3hyY2tVY0JkZw?oc=5)**
 > <small>36氪 · 国内 · 04:38</small>
@@ -96,29 +96,29 @@
 > [!tip] 私募股权 / 投资市场
 > 10/10 · 国内 5 / 国际 5
 >
-> **1. [Secondaries buyers increasingly deferring payments as GP-led deal sizes climb – Proskauer](https://www.altassets.net/featured/secondaries-buyers-increasingly-deferring-payments-as-gp-led-deal-sizes-climb-proskauer.html)**
+> **1. [豪威集团拟84亿元收购光芯片厂商 国内外半导体企业竞购光互连资产 - 财新](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPbUlyT2NUaHozenh6VFBHbFh4QVlWZ3Qtd21aaENVNnRabTlTYlZWVko4SUpxa0EwekJtSF9sWFo2MWFxVVpsNDF5NjhDdU1rSmhEcTVOYk9DRklRNjU4LS04MVE?oc=5)**
+> <small>财新 · 国内 · 17:34</small>
+> 豪威集团拟84亿元收购光芯片厂商 国内外半导体企业竞购光互连资产 财新
+>
+> **2. [Secondaries buyers increasingly deferring payments as GP-led deal sizes climb – Proskauer](https://www.altassets.net/featured/secondaries-buyers-increasingly-deferring-payments-as-gp-led-deal-sizes-climb-proskauer.html)**
 > <small>AltAssets · 国际 · 20:26</small>
 > Secondaries buyers are increasingly deferring payment of substantial portions of the purchase price amid uncertainty over asset valuations, while more than a third of GP-led deals are now exceeding $1bn in size, new research from internati…
 >
-> **2. [刚刚，松禾资本拿到了今年第8个IPO - 投中网](https://news.google.com/rss/articles/CBMiakFVX3lxTFBMVmRjbnZHcVQwVVZFRXVKbUNDUldSRnotaWJNYUt0SEJ3dE45dmlONVNZOUkzRXlDLVFWRHFUei1oQ3dRNm1tMzgxbmdWeEdwRmJuMDktWEJMOXk4MUlQUk52bXpkUV84QVE?oc=5)**
+> **3. [刚刚，松禾资本拿到了今年第8个IPO - 投中网](https://news.google.com/rss/articles/CBMibEFVX3lxTE0wQXVzVnAzZWx6d0U5U3pHU004ZkVkdWlDUFNtd1RWMVIxMjNTeDZCdUQxVWwxaUY4ZGdxRVN1UTJZU3d1U2IxYXZGOWd0NEMzU2FkM1A4RUZEUWROTmVDZVJpbGhQaDVCLWhzRA?oc=5)**
 > <small>投中网 · 国内 · 10:16</small>
 > 刚刚，松禾资本拿到了今年第8个IPO 投中网
 >
-> **3. [济煜医药完成总金额人民币17亿元B轮融资 - 投中网](https://news.google.com/rss/articles/CBMibkFVX3lxTE5MT2tGWEMyNlZPTmhfeklpZFRsM2xVanpVN0RkdXFiN2VPSHRNVFZkZVcwV0dfVGRETXNKQVhWSjJLMGZFUU5jbWFPc0lFUllHS0VtWW9NUVE2WXZaSTdDNGdzNHMyclJ0a3dKZm5B?oc=5)**
+> **4. [济煜医药完成总金额人民币17亿元B轮融资 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE5WamEwcFNRNG1BaDRLcTBiN2duR0x5ZGlTSHBNX1FlX2daWXFPSmU2Q1BSMk4xX19wV3YyZFVtb25yZEkwbDFLTU9MZUdJNWlBTDFkM3pwV3VPeWhyY01qN09yUUpWYVoyUmU4?oc=5)**
 > <small>投中网 · 国内 · 09:40</small>
 > 济煜医药完成总金额人民币17亿元B轮融资 投中网
 >
-> **4. [PE/VC基金退出回报低、周期长 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81NXdjaWdxM29UcGFuZWJqX3RJNkd3dzI0Y3UzbXRURWxWSlNhbTNWS1RmX0pLZVRhNUhoaE9tcmRhY3dEMldPOS1fbjhSdTgwRGZPeFBpZWJjR3hIaXhBcHlR?oc=5)**
+> **5. [PE/VC基金退出回报低、周期长 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81NXdjaWdxM29UcGFuZWJqX3RJNkd3dzI0Y3UzbXRURWxWSlNhbTNWS1RmX0pLZVRhNUhoaE9tcmRhY3dEMldPOS1fbjhSdTgwRGZPeFBpZWJjR3hIaXhBcHlR?oc=5)**
 > <small>财新 · 国内 · 10:00</small>
 > PE/VC基金退出回报低、周期长 财新
 >
-> **5. [小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3UmRibUV5OXpNc3daazBwR2lLaEVSWWVpUnFlbHNFVnljOEVIR1Z5SzVvbkNWb0o3LUpCQUlUWTAyWWFybGFmQUpEYlZjQQ?oc=5)**
-> <small>36氪 · 国内 · 19:21</small>
-> 小红书领投、红杉中国押注，AI运动穿戴硬件公司拿下数亿元融资，模块化手表将上市｜硬氪首发 36氪
->
-> **6. [Boston joins wave of lawsuits claiming private equity deals inflated firetruck prices - Reuters](https://news.google.com/rss/articles/CBMixwFBVV95cUxOc2t3bnJnd2IzYW5EM2J1Vm1EUEhjczJESTQ3X2JHbGczR3poalJtTG9kRHVyVmxTdXRnSzNpZEVtNU1KSlNBUzZCd0hCdUhpblpNRl9wSzlSMmxwaDVqYXNFUjhIUVFselBVUXVNa0tlZkszcVpmVkwwemVvYmQ0X21PT01IaHRjLXFUSTVPWkFYazhMZjN0OVNueU13ck5GVEpDS0VfMjNnSUZqWThvZmh5dDU2R3JFTktpeE5qdDQ1NXptWXI4?oc=5)**
-> <small>Reuters · 国际 · 04:58</small>
-> Boston joins wave of lawsuits claiming private equity deals inflated firetruck prices Reuters
+> **6. [最新财新周刊｜上市公司系私募退潮 - 财新周刊](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9uRE5iRjFCX2xhTUMxZWM1Mzg2RExNT2lfOHFJR1B4R0dBNWdRX3pSSjdYZW5oT042cU1SbjlkZElTXzNXRW95VzhPTmdyUFl5VTV2a2w1by1DMC0xT1Y5RQ?oc=5)**
+> <small>财新周刊 · 国内 · 19:55 · `可能需订阅`</small>
+> 最新财新周刊｜上市公司系私募退潮 财新周刊
 >
 > **7. [424 Capital hits $400m hard cap in three months as third fundraise dwarfs debut vehicle](https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/424-capital-hits-400m-hard-cap-in-three-months-as-third-fundraise-dwarfs-debut-vehicle.html)**
 > <small>AltAssets · 国际 · 20:03</small>
@@ -132,13 +132,13 @@
 > <small>Bloomberg.com · 国际 · 19:30 · `可能需订阅`</small>
 > KKR CEOs Near $1.4 Billion Payday as They Push Firm Beyond Private Equity Bloomberg.com
 >
-> **10. [AI运动穿戴品牌“苔源MossCode”完成数亿元Pre‑A轮融资 - 36氪](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aVnQwcHJTUnlvd2JIRjFXUHJvSWU0dURSTDMwbThlYkdvbW5ZQUtyR0Zqc0JwdE96NEVUUG1rNUtwUkI4bmw0RldFVGtTNXJFSWhUMWN1Vlcza00?oc=5)**
-> <small>36氪 · 国内 · 17:46</small>
-> AI运动穿戴品牌“苔源MossCode”完成数亿元Pre‑A轮融资 36氪
+> **10. [Private Equity Buys Canada’s Best-Performing Utility Company - Bloomberg.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX0E5T2JQeDVoNDRsVmY1ZDNYaTZRU1BCbUVlcVlBSmUtTVJRMEx6LWVKQTQxcExxa1J2c2VjeTc3WHNhS1E4eEtKbjRqOUVLWkxKcDNOc0ZmLXhWSngwMXYzZ1k5bndGbmdJa2VRWGNoM0plcmphb3pwRHVacm1SVHFSZmllanF5UktZRXBSS3kxMThyTnJIQW9MVmhKV3hrbmRHb2JqMWlGUk1wNktEWFJfOFhUdGh5R0lpWHV5MDByR3Z2VjVJUVZ1VG11UQ?oc=5)**
+> <small>Bloomberg.com · 国际 · 06:26 · `可能需订阅`</small>
+> Private Equity Buys Canada’s Best-Performing Utility Company Bloomberg.com
 >
 
 > [!warning] 抓取失败但不影响成稿的来源
-> 36氪 (ParseError)、Google News China Tech Finance (HTTPError)、PE Hub (ParseError)、Private Equity International (ParseError)、Buyouts (ParseError)、Google News China Exit Simple (HTTPError)
+> 36氪 (ParseError)、PE Hub (ParseError)、Private Equity International (ParseError)、Buyouts (ParseError)
 
 #daily-news
 <!-- daily-news-digest:end -->
