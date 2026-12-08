@@ -1,8 +1,8 @@
 ---
 type: daily-news
-date: 2026-12-07
+date: 2026-12-08
 generated: true
-generated_at: 2026-12-07T14:30:04+08:00
+generated_at: 2026-12-08T17:58:26+08:00
 categories:
   - finance
   - tech-ai
@@ -18,95 +18,95 @@ tags:
 > 摘要来自 RSS/新闻源描述，保留原文语言；`可能需订阅` 表示该来源可能有付费墙。
 
 > [!quote] 财经 / 金融
-> 10/10 · 国内 4 / 国际 6
+> 10/10 · 国内 3 / 国际 7
 >
-> **1. [Blockbuster IPOs Threaten to Flood the Market With Stock - WSJ](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUZoZXYwcUtUTXJXaUxxM3FTRnNuMDVPYnVkSVNYUDJfNlBNSXR1eUZTZndwcERqTFpJS1ZkZWhfQzdieHdsZERPMzhPbWU3Q1Vud2pGcnBtY1hBRmdoejVPOG9TajNNTXVVR2dmS3dfdVgyUlA5T1BKaTRNYUstSl9ueldKZnBQSU9uNldvOTR6V1k2SHdoblgxcFpOMHJnZ3c?oc=5)**
-> <small>WSJ · 国际 · 18:30 · `可能需订阅`</small>
-> Blockbuster IPOs Threaten to Flood the Market With Stock WSJ
+> **1. [港证监继续严查IPO操纵 汇舸环保遭勒令停牌 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PVUJPMDFpWmdwTWJPMmFrSmliaEdORHpwcS1mcnIyWTdOWkRiUHpZbHNWakNmRWU1RUk5SWtDZlZ6WE9WSk03a1hQWldXZlFkOU91cURpeWkwYTVLQW5GRHN3?oc=5)**
+> <small>财新 · 国内 · 12:26</small>
+> 港证监继续严查IPO操纵 汇舸环保遭勒令停牌 财新
 >
-> **2. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html)**
+> **2. [呼应资本市场稳市机制 社保基金权益投资范围拓宽比例未变 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KbHRFSzJrS1RsQjVkQW94akNwWUpxR2hkRGxiQnhRa21LRjZXN2Q1MVFXcmFaemVWM2hpZThMT29DdmsxcHpIQUl1YV9WMWRTWmx0M0k5TFloR21wLUdzY0ZR?oc=5)**
+> <small>财新 · 国内 · 11:52</small>
+> 呼应资本市场稳市机制 社保基金权益投资范围拓宽比例未变 财新
+>
+> **3. [Fed's John Williams indicates higher interest rates likely 'over time' to address inflation](https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html)**
 > <small>CNBC Finance · 国际 · 21:33</small>
 > The influential central banker expressed confidence that inflation will get closer to the Fed's 2% target in 2027.
 >
-> **3. [Stock Market Today: Stocks Drop on Tech Sector Worries](https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html)**
+> **4. [As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace](https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html)**
+> <small>NYTimes Business · 国际 · 18:03 · `可能需订阅`</small>
+> Kevin M. Warsh, the chairman of the Federal Reserve, has been averse to sharing his policy preferences, stoking uncertainty about the central bank’s strategy to tame inflation.
+>
+> **5. [Stock Market Today: Stocks Drop on Tech Sector Worries](https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html)**
 > <small>NYTimes Business · 国际 · 05:05 · `可能需订阅`</small>
 > The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.
 >
-> **4. [Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says - WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS29PcmtMZmlJbVB6aG0wc3c4Nzh4MGxiRlRSdmFyLUlHZ3FXRS1uWW9KZmthdkRaUEFOVURlekRGdDgzbFYtTUxfSnZFcUxjQ0pLLWNodm12bXlfWTFPNWJWZFhuQzFBNVlVZVZKOWx3MG1QcGdlRkthNGlYSlhfcThaQ0RFeS1JZjM2anVuZk1weGR4S012WW9xVHhIMFRjUUEzeWVDZ3RubXllVUpHU0Voc09ya0RLX2VJ?oc=5)**
-> <small>WSJ · 国际 · 02:58 · `可能需订阅`</small>
-> Brokerage Promising Access to Hot IPO Shares Was a $4 Billion Fraud, SEC Says WSJ
+> **6. [The Fed's looming interest rate increase is the easy part. What comes next will be harder](https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html)**
+> <small>CNBC Finance · 国际 · 04:42</small>
+> Raising rates might be the easiest decision the Fed will have to make for a while.
 >
-> **5. [潘功胜：人工智能正成为央行关注的重要宏观变量 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1YX2NZeGIzZjIya2dtRFpIRVZ3WmtNUVJmM2lJVldsTUZaaVBaOTlqWnVvTEozbW1LbjU2WG5kMnRvQ1k3VnoxMURtNGVfRmpWa0tv?oc=5)**
-> <small>第一财经 · 国内 · 02:09</small>
-> 潘功胜：人工智能正成为央行关注的重要宏观变量 第一财经
->
-> **6. [Despite Lackluster Job Gains, Fed Remains Focused on Inflation](https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html)**
-> <small>NYTimes Business · 国际 · 21:55 · `可能需订阅`</small>
-> The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.
->
-> **7. [Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC](https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5)**
-> <small>CNBC · 国际 · 17:13</small>
-> Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness CNBC
->
-> **8. [港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 - 第一财经](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PT004LU5RMm12RmJMVHFfR2pFYWJqdjVDXzhNanF0QU1XVWNpelpvWThIX00zeWdSX1N6b19fMWgycjFDRDVVb19qZXFxWGk3WVE?oc=5)**
-> <small>第一财经 · 国内 · 12:55</small>
+> **7. [港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 - 第一财经](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PT004LU5RMm12RmJMVHFfR2pFYWJqdjVDXzhNanF0QU1XVWNpelpvWThIX00zeWdSX1N6b19fMWgycjFDRDVVb19qZXFxWGk3WVE?oc=5)**
+> <small>第一财经 · 国内 · 12:53</small>
 > 港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 第一财经
 >
-> **9. [财经早知道｜国务院安委会挂牌督办沈海高速福鼎段隧道着火事故查处 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nMzE2TkYzMzd1VDg5LXNZY0xIdjNJem8xTlZEU2IyVU9GT0lXMjZvMDh3SklIVTZ2emZtUjZXTU4tUll2dE5OV3JROGU0YUFrcllrR1RwUnhpaFRfcjI1eTVn?oc=5)**
-> <small>财新 · 国内 · 07:16</small>
-> 财经早知道｜国务院安委会挂牌督办沈海高速福鼎段隧道着火事故查处 财新
+> **8. [Anthropic CEO says US should only pause AI development if China does too - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5)**
+> <small>Reuters · 国际 · 19:29</small>
+> Anthropic CEO says US should only pause AI development if China does too Reuters
 >
-> **10. [从“重整第一房企”到退市倒计时 金科为何走不出重生之困 - 财新](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LQ3JmU0xiaFBBSFpucld6Y0xsc2dzbU1aRUlnTXNGVndFSHRwSjVxbDV1UkxBS0ZMWnEtaFZ6ekdKbmUwX0RMVmVrTldUSC1JN0VlYTZpa2xNTUpwY1MwbQ?oc=5)**
-> <small>财新 · 国内 · 23:18</small>
-> 从“重整第一房企”到退市倒计时 金科为何走不出重生之困 财新
+> **9. [US banks face pushback on efforts to shift liability for AI agents to consumers - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaEVLVzFYdGJNb21SWG42RTVPTkk1M3I0ZzQ1ZE9TVlRBS19xNm1zQWlhdkhXUlZZeXBQOUlqd2tJbUpMLS1iRVpFcE5kUk1Fb1NRcXlaZ0xxSmY5Sk1RRWpCbEZETVdjbzl1MzFjNzlhd0lsLTlHYnJVT0JuWnhiOTBESklhR292WldSdWRsTWZJZUxDT3VHRDBMOUNhZTlpUGFHNzhwNmwyWmJ6VEZrWVZoa2E4endzS01PcmpUZw?oc=5)**
+> <small>Reuters · 国际 · 18:12</small>
+> US banks face pushback on efforts to shift liability for AI agents to consumers Reuters
+>
+> **10. [Financial Services Roundup: Market Talk - WSJ](https://news.google.com/rss/articles/CBMiggFBVV95cUxQbXBRcVhVSDVId3JzZWgyRW5QWnJEbFVaVDROYzlOS2J4WGZsWWxMRnNaY042N1VrTzFoNmhnRzZNOEJ0dzRFR2hWRzVjZDdFU2lOZmI0R0RyOGNUY09QX05waWNhUDFWLUhMUmV2cC1mQmtscFNjeUJYS1VlaHVYam5B?oc=5)**
+> <small>WSJ · 国际 · 16:03 · `可能需订阅`</small>
+> Financial Services Roundup: Market Talk WSJ
 >
 
 > [!example] 科技 / AI
-> 10/10 · 国内 2 / 国际 8
+> 10/10 · 国内 3 / 国际 7
 >
-> **1. [Here’s how AI is hijacking the drug industry from the inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)**
-> <small>MIT Technology Review · 国际 · 18:00</small>
-> In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in history’s largest s…
+> **1. [OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)**
+> <small>MIT Technology Review · 国际 · 19:21</small>
+> Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.…
 >
-> **2. [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)**
-> <small>MIT Technology Review · 国际 · 22:00</small>
-> The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine dis…
+> **2. [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/)**
+> <small>MIT Technology Review · 国际 · 02:28</small>
+> This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly di…
 >
-> **3. [Trump Visits TSMC Chip-Making Plant in Phoenix](https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html)**
+> **3. [Nvidia lawyer says Megaspeed raised no 'red flags' during customer review - Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5)**
+> <small>Reuters · 国际 · 14:51</small>
+> Nvidia lawyer says Megaspeed raised no 'red flags' during customer review Reuters
+>
+> **4. [How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html)**
+> <small>NYTimes Technology · 国际 · 08:29 · `可能需订阅`</small>
+> Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.
+>
+> **5. [Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)**
+> <small>TechCrunch · 国际 · 02:37</small>
+> This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.
+>
+> **6. [Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQaU1uWXhhSjVCWWUtdXpQa2NOUDQzZUFReUQ5bTZSM0pjM1BEU2V2VTI1akV5QXRUSVJHM013WUxHaGtEaWRwdm9tRWhFMk5GNUxMUVhqb2VYTlNzRlJDa3ZyalZ6eWw5Z2EwTGhsQmJTLUhlUzBSaDQxb3FsbXJFekRHeXdlMHhISHNUVGpuQVpSak5rekZ6b0lqVGgtRjBFcTVzQTIwQzVMRm9DcEIyUnZn?oc=5)**
+> <small>Reuters · 国际 · 19:57</small>
+> Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO Reuters
+>
+> **7. [Trump Visits TSMC Chip-Making Plant in Phoenix](https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html)**
 > <small>NYTimes Technology · 国际 · 05:06 · `可能需订阅`</small>
 > President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.
 >
-> **4. [Scams, Lawsuits and Data Centers: The Man Married to Alice Huang](https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html)**
-> <small>NYTimes Technology · 国际 · 01:15 · `可能需订阅`</small>
-> Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.
->
-> **5. [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxODI1WDRnZW95MmtGSFBTQ2djQ0h2MURqLWNSOWF3V1k3MFhkWDdVcXJuYnlueHJJQXBjdFF2X1RSd3hmbk1tSl8zVzUtQQ?oc=5)**
+> **8. [突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxODI1WDRnZW95MmtGSFBTQ2djQ0h2MURqLWNSOWF3V1k3MFhkWDdVcXJuYnlueHJJQXBjdFF2X1RSd3hmbk1tSl8zVzUtQQ?oc=5)**
 > <small>36氪 · 国内 · 16:26</small>
 > 突发！OpenAI、Anthropic被曝叫停密码学研究，最强模型已被紧急撤回 36氪
 >
-> **6. [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
-> <small>TechCrunch · 国际 · 04:22</small>
-> OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.
+> **9. [英伟达、微软、OpenAI 发起联盟，共享Agent 上下文，Anthropic 缺席 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5WeDRCM3VVVzhiOFRqUjhrV0RMdlhJZzltZFBFR1IyY3pCMXFOZWZWU2R3WmxaajFOZHgxYmk5c2lLbW5MRDFFSmhlZE5XQQ?oc=5)**
+> <small>36氪 · 国内 · 20:30</small>
+> 英伟达、微软、OpenAI 发起联盟，共享Agent 上下文，Anthropic 缺席 36氪
 >
-> **7. [OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)**
-> <small>The Verge · 国际 · 03:52</small>
-> OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The com…
->
-> **8. [Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
-> <small>TechCrunch · 国际 · 00:45</small>
-> Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.
->
-> **9. [OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyX29LTVY4RnI2ZGRSR00ybUJueGpQUFBWaGFyeEgzdEdzSzZBdklQSndZZVBVazNDWElOemtPMXBRUFBCN1AzLVJhcnd3QQ?oc=5)**
-> <small>36氪 · 国内 · 17:37</small>
-> OpenAI、Anthropic再联发声明：新模型发现重大密码学缺陷 36氪
->
-> **10. [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store)**
-> <small>The Verge · 国际 · 03:11</small>
-> We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But t…
+> **10. [英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽” - 纽约时报中文网](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDNKNlFQTHR1NDlnQTVYZzdsd1F5M2pqMXRwOEZtTXhOcG40YTJESTh5eGZieTR1TnE4aS12N3QwWnI4YzlsWm9IT3NiUER5QnZ6S00wclBVckZGUjQyN0kzeG9NVW5sWVIwcF9qbWlKT3JFR2wyemVCN0JCbm5leFNaX1ZWeEw1QWZROEtfanY?oc=5)**
+> <small>纽约时报中文网 · 国内 · 10:56 · `可能需订阅`</small>
+> 英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽” 纽约时报中文网
 >
 
 > [!tip] 私募股权 / 投资市场
-> 10/10 · 国内 4 / 国际 6
+> 10/10 · 国内 5 / 国际 5
 >
 > **1. [Secondaries buyers increasingly deferring payments as GP-led deal sizes climb – Proskauer](https://www.altassets.net/featured/secondaries-buyers-increasingly-deferring-payments-as-gp-led-deal-sizes-climb-proskauer.html)**
 > <small>AltAssets · 国际 · 20:26</small>
@@ -132,21 +132,21 @@ tags:
 > <small>AltAssets · 国际 · 20:03</small>
 > US lower mid-market buyout house 424 Capital has reached the $400m hard cap for its third fund after just three months of fundraising, having collected $60m for its debut vehicle six years ago. The post 424 Capital hits $400m hard cap in t…
 >
-> **7. [Japan's low-return supermarkets are tantalising to private equity - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVFEMzU3eGM1aGZidmx2Wk05NzdmVlNtQWliZXBPTFlHR0FMNFhVT0s5T2xJUi01QmIxTWV1dnN4RDAwQ0tQTHRwOE5oUFRZZE12RDczbDZrdGFXdkRZT19Vc3A3MjFicWVzc3ZIQnc0TE0tUm80U3RSNEZTdW41MHNzQlNkNzNXb0hIMnFJamJ5LTRXZm9EOG40OHhJV29JRmZobG1UdWh0bXVVU2Y5SDlIcmxNZGpy?oc=5)**
-> <small>Reuters · 国际 · 17:23</small>
-> Japan's low-return supermarkets are tantalising to private equity Reuters
+> **7. [Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’ - WSJ](https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjgtOEVyRVRPS2RHWkpYVkZ3QzUwV1hUaWV6SVQ5a09LRU0tVmZjbXZveklmR1NXdEVJem5oX29oY2c5Yl9TeDRRVkttZkp0OGhLX3YxSXBkYWRUM3NhU2k0bm94eTZFMUVhVjN4SHlLWUpZSUdacnB5WjBXc3FIU2xfTWpqeGZPUTZiSURkOUFxRkZEWVpZcG5BNTVZenVKdUFkTXVYNnQwSXBvN19GamtnZ2c?oc=5)**
+> <small>WSJ · 国际 · 15:34 · `可能需订阅`</small>
+> Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’ WSJ
 >
-> **8. [KKR CEOs Near $1.4 Billion Payday as They Push Firm Beyond Private Equity - Bloomberg](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNajZjamN4N19WRlZjWU4wOV9xdlRSTFZaUUJ0NHJKNHYwTE1DZmFBcmlZMG5TU1JkRzBzVHJHTHVmZzNoM3lVRG5Gd21sVVFXbS1rNVR4OG53bWIzWGhPeUFvWmZNbVhQVWFwdHBhOUpmM0s0YVNhcF8xeno0azFNN1lRWTdoWFNSa1BkM2xPM1JxNVgzenlZSHMtMUtIQm9UWGNPcE4yQUZNdlRSQ3o3ZGxpd3RhUmhuWTl2NXpBT2hiUQ?oc=5)**
-> <small>Bloomberg · 国际 · 19:30 · `可能需订阅`</small>
-> KKR CEOs Near $1.4 Billion Payday as They Push Firm Beyond Private Equity Bloomberg
->
-> **9. [KKR CEOs Near $1.4 Billion Payday as They Remake Buyout Giant - Bloomberg Law News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHNrdmZyemU2V0hyMmI4cGVNNGd6Vi1HOWVSMy1NRWMyeGp2VlVDcWNsaWpnUThxNEFmaEcwaGxNak1BVHBfRjFfTzM0X1JmTGp4VEFjYnFWZk5uY2gtOG5PZlFNNlI1T2FQc0tTWmNGNHcxQm41T3dxU0loU051ZGsxOTUwdTBiZ2hYdG9kNG1LZzUtYjVIdHpHeUJyWUMzNGlBWHhtU2U?oc=5)**
+> **8. [KKR CEOs Near $1.4 Billion Payday as They Remake Buyout Giant - Bloomberg Law News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHNrdmZyemU2V0hyMmI4cGVNNGd6Vi1HOWVSMy1NRWMyeGp2VlVDcWNsaWpnUThxNEFmaEcwaGxNak1BVHBfRjFfTzM0X1JmTGp4VEFjYnFWZk5uY2gtOG5PZlFNNlI1T2FQc0tTWmNGNHcxQm41T3dxU0loU051ZGsxOTUwdTBiZ2hYdG9kNG1LZzUtYjVIdHpHeUJyWUMzNGlBWHhtU2U?oc=5)**
 > <small>Bloomberg Law News · 国际 · 19:30 · `可能需订阅`</small>
 > KKR CEOs Near $1.4 Billion Payday as They Remake Buyout Giant Bloomberg Law News
 >
-> **10. [Nasdaq’s Friedman Sees Busy 2027 After Year-End Pause in Wake of Anthropic IPO, Volatility - Bloomberg](https://news.google.com/rss/articles/CBMivAFBVV95cUxQWFNweXZLUEp5dEpjX1oxU19vcHVxLWtjY01kTTZRTy00TlA3UDBWa0xDdkJ4OWZGekVIaFNMMU1ETnlRSTBiLTBlblRVeHVIdFFzblVSV0pxaG9qNml0RG1GM1ZnNXNuQVNBalBYZzY4WUVudlpvd1QybFo5d0hGSXpIRldQWlF3cTdweHFzaGc5S05MNEp1MzlJRjRrWHVoZ1BPOWxKVllmVnZBZk5qSmI0M191VkU1dmZFNg?oc=5)**
-> <small>Bloomberg · 国际 · 01:16 · `可能需订阅`</small>
-> Nasdaq’s Friedman Sees Busy 2027 After Year-End Pause in Wake of Anthropic IPO, Volatility Bloomberg
+> **9. [Watch Asia Alts: GCC Investment in China Private Equity Rises - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNeTdpdmNqcWxLUkdMN0JTZEVUYTdSUlI2WUdqSUxGdmViQlE5RWoxVXBHcU5GbjItUmJ1b3NyQmJNbzJ3QzUxTS1tQzlTWjN6cUV4RC1MRURHZXVNLWZKQUtvNXM1aTlSVlBhN0tVbFJUMTN6WnFic0lUSnJrSnhtLV8wdko4dC1JWmtOMTl4cTdpZFVzYnZvUGE1U1dnUjM5Vnl5cEQ5M3FZb2xHaGc?oc=5)**
+> <small>Bloomberg.com · 国际 · 08:00 · `可能需订阅`</small>
+> Watch Asia Alts: GCC Investment in China Private Equity Rises Bloomberg.com
+>
+> **10. [灵巧手公司「达显身手」完成顺为领投数亿元新一轮融资 - 亿欧](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TTE1SWHQzYnhORERwYUdoZ0ljUVJaNjZad2U2WXZpSmY5bkxIQ01QM3diSjVJV014aXZtZlBHTGtaZ25UOHk1V3pFeWtSSHd2V3E5Z2NOMnB4UQ?oc=5)**
+> <small>亿欧 · 国内 · 13:22</small>
+> 灵巧手公司「达显身手」完成顺为领投数亿元新一轮融资 亿欧
 >
 
 > [!warning] 抓取失败但不影响成稿的来源
