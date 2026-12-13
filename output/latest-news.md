@@ -1,8 +1,8 @@
 ---
 type: daily-news
-date: 2026-12-12
+date: 2026-12-13
 generated: true
-generated_at: 2026-12-12T21:50:23+08:00
+generated_at: 2026-12-13T19:53:18+08:00
 categories:
   - finance
   - tech-ai
@@ -36,21 +36,21 @@ tags:
 > <small>NYTimes Business · 国际 · 01:27 · `可能需订阅`</small>
 > Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.
 >
-> **5. [日本央行预计将在12月会议上将利率上调至1.5% - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DejF1eDZHYWdoNUdONnZpSjJ2bGdBOHN4MjVWUXhpNWl0Nm9Jdk5Kbnp5ZDhCa1BrV25JNEp2dWEwN0hJOGxjb2ZpWG9BRlY5OFQw?oc=5)**
-> <small>第一财经 · 国内 · 13:54</small>
-> 日本央行预计将在12月会议上将利率上调至1.5% 第一财经
+> **5. [Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5)**
+> <small>Bloomberg.com · 国际 · 02:14 · `可能需订阅`</small>
+> Plunging Bank Stocks Are a Dangerous Sign for Market and Economy Bloomberg.com
 >
 > **6. [India and Britain Are in a Standoff Over Scotch. Here’s a Taste.](https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html)**
 > <small>NYTimes Business · 国际 · 18:04 · `可能需订阅`</small>
 > There is a stubborn dispute over tariffs on the spirits in India, one of the world’s biggest whisky markets, despite its sweeping trade deal with Britain.
 >
-> **7. [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)**
-> <small>CNBC Finance · 国际 · 03:52</small>
-> Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.
+> **7. ['Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb](https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html)**
+> <small>CNBC Finance · 国际 · 02:00</small>
+> Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.
 >
-> **8. [Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year - WSJ](https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWJEanR0TlFDVUJWNFBIZkJ3N1NpdjB0OTdQNTdtTmVaNGxzT1pDMUdUaS1ZQURTZ2daSHkxY0JjS21YQXZpYzZFa1lPX3BSZm1wUW1sVWw1NWQ3aW9iZlFPdHJfSGpWaDliVk1HNFQzOHd1REhkYU5CUVNmel9lZkVJSUZqTExpQW5Ddy1HZDN5c1RXM1E?oc=5)**
-> <small>WSJ · 国际 · 08:03 · `可能需订阅`</small>
-> Exclusive | Fintech Company Plaid Plans Long-Awaited IPO Next Year WSJ
+> **8. [蔚来港股涨近6% - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xWXdNS0tlMm01Mkc5UTV2SVR4MXp6ODNlY2dxb25QMXlhdmwzLUxGWEx3dDlyX1hIQ3pTQ1owUVJuTDhFN2MxNVFHaTcxLW9UYXln?oc=5)**
+> <small>第一财经 · 国内 · 10:16</small>
+> 蔚来港股涨近6% 第一财经
 >
 > **9. [广发基金获评2026第一财经中国企业社会责任品牌典范“可持续责任典范” - 第一财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DOU5MLTlZTlJVRmJpeTFiVmlDeTIxamVYYW81NmU3cEZmamdSWmU2MlRuOGhyLVpiaU8wUzY4VUhYMWhob21DMmY3bVdlQ19q?oc=5)**
 > <small>第一财经 · 国内 · 23:31</small>
@@ -62,7 +62,7 @@ tags:
 >
 
 > [!example] 科技 / AI
-> 10/10 · 国内 3 / 国际 7
+> 10/10 · 国内 2 / 国际 8
 >
 > **1. [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)**
 > <small>MIT Technology Review · 国际 · 18:00</small>
@@ -72,37 +72,37 @@ tags:
 > <small>MIT Technology Review · 国际 · 18:00</small>
 > Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation wi…
 >
-> **3. [Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes - Reuters](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5)**
-> <small>Reuters · 国际 · 05:46</small>
-> Nvidia slashes Huang's salary to $1 as chipmaker details mounting legal woes Reuters
->
-> **4. [How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html)**
+> **3. [How China Exploited a Loophole to Gain Access to Nvidia Chips and American Money](https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html)**
 > <small>NYTimes Technology · 国际 · 08:29 · `可能需订阅`</small>
 > Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.
 >
-> **5. [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)**
-> <small>The Verge · 国际 · 05:05</small>
-> OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and te…
+> **4. [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)**
+> <small>The Verge · 国际 · 01:24</small>
+> OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single Chat…
 >
-> **6. [Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5)**
+> **5. [Texas power demand could triple over next six years on data center boom, grid operator says - Reuters](https://news.google.com/rss/articles/CBMirAFBVV95cUxPaUsza3l1QUpEY0VCYnpDSXcyTzVGOTg1UmNsem5SXzhPUFdRenpGZUZiUlBQMGxUbGxVdDFWVEFmN3I4M0dDZ2pjNjk5T01idzlQaDVxcGw4MlNUREJsbURTTldGNlp6eWp5cUM0TEhNbjN0dUVYSUVUeUdJRTNCVUladGpZWTV0dFRyNVBKWkhtaUpOOTFJU3hsZmk2UWlPT2s2U2hxaGFXRkh6?oc=5)**
+> <small>Reuters · 国际 · 02:40</small>
+> Texas power demand could triple over next six years on data center boom, grid operator says Reuters
+>
+> **6. [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)**
+> <small>TechCrunch · 国际 · 02:00</small>
+> Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+>
+> **7. [Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5)**
 > <small>Bloomberg.com · 国际 · 10:17 · `可能需订阅`</small>
 > Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns Bloomberg.com
 >
-> **7. [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)**
+> **8. [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)**
 > <small>TechCrunch · 国际 · 08:55</small>
 > Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
 >
-> **8. [马斯克上天之后，AI算力又瞄准了大海 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Damp2dmFEVF9QQjFmTmF2WHhEWjc3WlMwWTZnT3ZBYW0yQU42M2JuQ3ZqVHRaOENaUWNidFJYRlZrRzR3VFR2UG5GRDVNQQ?oc=5)**
-> <small>36氪 · 国内 · 11:51</small>
-> 马斯克上天之后，AI算力又瞄准了大海 36氪
+> **9. [最新财新周刊｜算力投资之变 - 财新周刊](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vQjdVb0R0aXpwb3JVR1lCR2wzTXNYeF96bG1VWnBJbThyYUJPV0tKRExYUS1kc19TT2dCTUZqTXBiSXVhZlFENVVTQ1lUUm9Eajk1ZkxoMGs3UEs5WTg1cQ?oc=5)**
+> <small>财新周刊 · 国内 · 19:43 · `可能需订阅`</small>
+> 最新财新周刊｜算力投资之变 财新周刊
 >
-> **9. [芯片巨头，疯抢光互连资产 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE0zR1A3QzRWTDFxNTlpWDdtTkJUT2JZQmhuRHlKd19WTndfekJHQVozaU5ER0Z0bnktVmNPUHZFMU8tS0FhMlVGRXpMWWI0QQ?oc=5)**
-> <small>36氪 · 国内 · 18:48</small>
-> 芯片巨头，疯抢光互连资产 36氪
->
-> **10. [英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽” - 纽约时报中文网](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDNKNlFQTHR1NDlnQTVYZzdsd1F5M2pqMXRwOEZtTXhOcG40YTJESTh5eGZieTR1TnE4aS12N3QwWnI4YzlsWm9IT3NiUER5QnZ6S00wclBVckZGUjQyN0kzeG9NVW5sWVIwcF9qbWlKT3JFR2wyemVCN0JCbm5leFNaX1ZWeEw1QWZROEtfanY?oc=5)**
-> <small>纽约时报中文网 · 国内 · 10:56 · `可能需订阅`</small>
-> 英伟达芯片与华尔街资金：东南亚成为中国AI“灰色枢纽” 纽约时报中文网
+> **10. [谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一” - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NZ0JuWEFYSy1pZGRub0FMcmxSajNGU3lxZ3NSM1l1ZDFjeklrb1puMHM5aTJsczZHalFkbmpaQWpoTU03NDBCa3c4N0ltdw?oc=5)**
+> <small>36氪 · 国内 · 19:57</small>
+> 谷歌DeepMind智能体集群论文刷屏！“今年最酷的论文之一” 36氪
 >
 
 > [!tip] 私募股权 / 投资市场
@@ -112,41 +112,41 @@ tags:
 > <small>AltAssets · 国际 · 18:06</small>
 > Private equity firms are capturing a growing share of the global corporate carveout market, taking advantage of significantly lower acquisition multiples than those commanded by other buyout targets without having to hold businesses for lo…
 >
-> **2. [PE/VC基金退出回报低、周期长 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81NXdjaWdxM29UcGFuZWJqX3RJNkd3dzI0Y3UzbXRURWxWSlNhbTNWS1RmX0pLZVRhNUhoaE9tcmRhY3dEMldPOS1fbjhSdTgwRGZPeFBpZWJjR3hIaXhBcHlR?oc=5)**
-> <small>财新 · 国内 · 10:00</small>
-> PE/VC基金退出回报低、周期长 财新
->
-> **3. [GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium - Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5)**
-> <small>Reuters · 国际 · 01:38</small>
-> GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium Reuters
->
-> **4. [Breakingviews - COMMENTARY: UK aero buyout is quick trip to clearer skies - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkdnbVlTM1hyQkpVOHlXSEd5aFRZSUJYTmc3MnRtTDk1TEpLR3FlM0pYMktnU3VRM2VqY2o3M2tCUFBBRS15UlU2Mi1IRXpXTGdFa0F1bnNqdGpJSUpoQm12THN2c1ExVUVwbjZUdm9mYWNibWR2azkwSlJHbWRaZE9yekI5UE1CNEU3TXYtR3NJVm1LN0h0Q0lkMnRSR3NOMTR0eFdR?oc=5)**
-> <small>Reuters · 国际 · 22:31</small>
-> Breakingviews - COMMENTARY: UK aero buyout is quick trip to clearer skies Reuters
->
-> **5. [诺宇医药完成近3亿元B轮及B+轮融资 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE14MjRiT2VlRjloaHV1MEk3WG03bUF5SlNuQUZNek1HdTFUTlhrem8wYW5MQ0FSVkIzcEs2REZabmk1dE1hQjJWR1RjUnl3RDlpNS1xU3FmQTc1M0hMYkdOOEpFZm55TmVoUWp3?oc=5)**
+> **2. [诺宇医药完成近3亿元B轮及B+轮融资 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE14MjRiT2VlRjloaHV1MEk3WG03bUF5SlNuQUZNek1HdTFUTlhrem8wYW5MQ0FSVkIzcEs2REZabmk1dE1hQjJWR1RjUnl3RDlpNS1xU3FmQTc1M0hMYkdOOEpFZm55TmVoUWp3?oc=5)**
 > <small>投中网 · 国内 · 10:23</small>
 > 诺宇医药完成近3亿元B轮及B+轮融资 投中网
 >
-> **6. [安永：A股IPO筹资预计超2990亿，平均筹资额五年最高 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41ajAzVXFyc2pOQjlwbVJ4TERSaHc5TW1LQjdPbUJVb1lOZm9tRVZMQzZqNFpwdjZ5VjFwUlZtUUJIZ2ZUeVBQSHk4ZThOaW5VQ1VZ?oc=5)**
+> **3. [PE/VC基金退出回报低、周期长 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE81NXdjaWdxM29UcGFuZWJqX3RJNkd3dzI0Y3UzbXRURWxWSlNhbTNWS1RmX0pLZVRhNUhoaE9tcmRhY3dEMldPOS1fbjhSdTgwRGZPeFBpZWJjR3hIaXhBcHlR?oc=5)**
+> <small>财新 · 国内 · 10:00</small>
+> PE/VC基金退出回报低、周期长 财新
+>
+> **4. [PepsiCo’s Board Considering Ousting CEO Laguarta, WSJ Reports - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQV0pRX0FFVlZmSFowSWRjdzRxX0FWNndSNlFIWEN3MFNuS0N2MEQ3dXgwLThWWGFhRmIzTGxtV01fdDZuYTE1RzFBd0doSG84dEI4WmcwUW1ySDVBZHVuRmREdWlPempWblhBbTZrX045TktmUW1seWZQTTh6V0x0Z1JZU0wtZjdqRTkzN1UxdHRkQ3lYQkhndXdkcDl3TEh2YzYyUmFrU284YkhsUTVaZQ?oc=5)**
+> <small>Bloomberg.com · 国际 · 06:25 · `可能需订阅`</small>
+> PepsiCo’s Board Considering Ousting CEO Laguarta, WSJ Reports Bloomberg.com
+>
+> **5. [GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium - Reuters](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5)**
+> <small>Reuters · 国际 · 01:38</small>
+> GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium Reuters
+>
+> **6. [Breakingviews - COMMENTARY: UK aero buyout is quick trip to clearer skies - Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkdnbVlTM1hyQkpVOHlXSEd5aFRZSUJYTmc3MnRtTDk1TEpLR3FlM0pYMktnU3VRM2VqY2o3M2tCUFBBRS15UlU2Mi1IRXpXTGdFa0F1bnNqdGpJSUpoQm12THN2c1ExVUVwbjZUdm9mYWNibWR2azkwSlJHbWRaZE9yekI5UE1CNEU3TXYtR3NJVm1LN0h0Q0lkMnRSR3NOMTR0eFdR?oc=5)**
+> <small>Reuters · 国际 · 22:31</small>
+> Breakingviews - COMMENTARY: UK aero buyout is quick trip to clearer skies Reuters
+>
+> **7. [Elevate Service Group takes the private equity playbook public — with a compelling valuation gap - BNN Bloomberg](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYkJtTUZxR0Rydm45blRucmNqSmczOGhHZ3JUelAzdVVHendhZ3F6VFI2ZGEzYTlYMkVDSXV1cDlLeTlMcUxBN2FMR0xXdUNUR1lDUDNsbklRRWhSNFI0X1EzbURzaHRpdExyaHVfT0Rpc1FxQXFMV2I1ZEc3eGhBM2gtVFBzNlJNVE5XYXowdFFDY2ZYUUFfaGphUWVLLUdDNExROUJ5WEc0OVlrV00zaDFIdEstRnNuNGZfRmxaNlhUZTJYWmlWUGhweENwMm9sYzZNTnBTeTl2bldvSXAwV1hISk9KWlU?oc=5)**
+> <small>BNN Bloomberg · 国际 · 00:10 · `可能需订阅`</small>
+> Elevate Service Group takes the private equity playbook public — with a compelling valuation gap BNN Bloomberg
+>
+> **8. [安永：A股IPO筹资预计超2990亿，平均筹资额五年最高 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE41ajAzVXFyc2pOQjlwbVJ4TERSaHc5TW1LQjdPbUJVb1lOZm9tRVZMQzZqNFpwdjZ5VjFwUlZtUUJIZ2ZUeVBQSHk4ZThOaW5VQ1VZ?oc=5)**
 > <small>第一财经 · 国内 · 12:51</small>
 > 安永：A股IPO筹资预计超2990亿，平均筹资额五年最高 第一财经
 >
-> **7. [Milton Street hits $350m hard cap for third industrials-focused buyout fund](https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/milton-street-hits-350m-hard-cap-for-third-industrials-focused-buyout-fund.html)**
+> **9. [Milton Street hits $350m hard cap for third industrials-focused buyout fund](https://www.altassets.net/private-equity-news/by-region/north-america-by-region/united-states-north-america-by-region/milton-street-hits-350m-hard-cap-for-third-industrials-focused-buyout-fund.html)**
 > <small>AltAssets · 国际 · 21:20</small>
 > US lower mid-market private equity house Milton Street Capital has reached the $350m hard cap for its third fund, with the firm's employees collectively remaining its largest investor. The post Milton Street hits $350m hard cap for third i…
 >
-> **8. [Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOT2lhb296bTB3dnBmbTdaMWZCYS0zMnczcUVaNXRpMG01Y1VaN1Jfc1VybzVhMnhNTG15TW5hWDBWMXVyb1l6TjVWYkhrdWtXZjh3SGVwdHBYTDNtX0VBRXlzeTVnSzZvT0R4U3JydmV2anFlVmpIcDAydTg1NGIwN0FTMWQ1NnNIODJidHUxMkQxOGtoUUJ5VEU5OVlBQjVqVm1hMzNmN1lncDUtSmNIQw?oc=5)**
-> <small>Bloomberg.com · 国际 · 03:25 · `可能需订阅`</small>
-> Jim Chanos Says He’s Short ‘A Lot of’ Private Equity Companies Bloomberg.com
->
-> **9. [Rich Families Bypass Private Equity to Do More Deals Themselves - Bloomberg.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQa1NGamd0b0d4RW9pTm9qemJFdG1NSU9Od01DT2t3Rlhac0puTlY0T05ENzhLNEJ1a1RDXzVWeHlZOFVXZmhlVE9idlRfY0p4NzRGdVVVSHNZSFNtcGtQOTZpOElpeWtudHZMZ01jbXd0Mk9yb0tjTGdIRDdHLTRmN1FUbjN4WWp6R3h6WmhGcjBLUW9feWNhMUFQczQwNVc4ZGpOdUUzZGhqSVE2VTg4am03eXFVVmdOcGxoRFB1U1E2UVJMdkM0TnVB?oc=5)**
-> <small>Bloomberg.com · 国际 · 20:00 · `可能需订阅`</small>
-> Rich Families Bypass Private Equity to Do More Deals Themselves Bloomberg.com
->
-> **10. [苔源MossCode完成数亿元Pre-A轮融资，聚焦运动穿戴与个人健康Agent领域 - 投资界](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NU3Z2eXJDTE5fTmVQV1hORF9LUFZzUnJKUlE2SDhTU0ZqSEEteDB6OFlVSVdoX3BnR0VzdXFsMmkxWlA5Y3ktWEp0V05PcXNTTHdLU0JR?oc=5)**
-> <small>投资界 · 国内 · 13:07</small>
-> 苔源MossCode完成数亿元Pre-A轮融资，聚焦运动穿戴与个人健康Agent领域 投资界
+> **10. [港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容 - 36氪](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfXzBHVVA2UTBoSXhab3I3ZzJOUnBLVzRSNDlIR0xTTG1jaFRLeklGLVZiUkVYVFRQeS02Vmw4MXR4YU1OUkFxdUFwU3UtbXJYcEdaQWFzcU5VVzA?oc=5)**
+> <small>36氪 · 国内 · 17:30</small>
+> 港股IPO募资额有望创近五年新高 “A+H”上市公司进一步扩容 36氪
 >
 
 > [!warning] 抓取失败但不影响成稿的来源
