@@ -8,77 +8,77 @@
 > [!quote] 财经 / 金融
 > 10/10 · 国内 4 / 国际 6
 >
-> **1. [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)**
+> **1. [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)**
+> <small>CNBC Finance · 国际 · 03:54</small>
+> Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
+>
+> **2. [Advent-backed Svatantra Microfin's India IPO fully booked on final day of bidding - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxPdUZjZ0xsQ2lweDR0bjlGaktJZHVscmNHdTM2VkVaZHhuYUJKT0FfRWsyYWNnOFEwX3VzOU9Sb0VmNXZVRnItUnNLdWF4QnBrQXNFUXVRSlpuNHBaR3djV05kMUJpeTdmRkZaS3ZrZFlKVUlzRGVXNFd1U2t6emRjWEloN0dhTUtZdmg5UFM4VDJKTGNFbjgyLXNyQ1FMRklFYTdIWlpyWmxUd2dQTlQ0VlhDWURsTEFXUUhqTUgzbw?oc=5)**
+> <small>Reuters · 国际 · 16:44</small>
+> Advent-backed Svatantra Microfin's India IPO fully booked on final day of bidding Reuters
+>
+> **3. [Carlsberg India IPO fully subscribed as investors back premium beer push - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNX1d2MmRDTUZiWnktWmsxRWY5SS1TdU1nUGk1a0tJYXlVMzN5TklKcnh2bW0yRXBkOU5WbzVMeE1ucXcwSFFJaHZJSGZwcXJCMFM4bDgwQ2NwTlRDcEl2R1B3Y3Z0dWlqSUdMZFdCU09JXzFoZHVHOEpWM1RoNkxmS2IzZEE0M0RBVGdKWU16OS1Za1NqWFNndGpWaU1lcDJadFFJNXdjNjFzQk1IcEItaE5aZDlqVllKSl9qZw?oc=5)**
+> <small>Reuters · 国际 · 15:54</small>
+> Carlsberg India IPO fully subscribed as investors back premium beer push Reuters
+>
+> **4. [年末“超级央行周”再临 欧日央行同步加息英国维持利率不变 - 财新](https://news.google.com/rss/articles/CBMiakFVX3lxTE8xa1VPVk9ZUWNQRVd6YmdyV1V4NXRVWXdvQjRLSzVmWEEzOFh0a2QyY1ZoMUFISUlMNDIzUC1PemQwZ09tQ2xhZ2RNNFFjU2NiWHFjVWFzNGZadTNyaTFIcFR4Ml82UFZ2cFE?oc=5)**
+> <small>财新 · 国内 · 13:09</small>
+> 年末“超级央行周”再临 欧日央行同步加息英国维持利率不变 财新
+>
+> **5. [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)**
 > <small>CNBC Finance · 国际 · 03:40</small>
 > The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.
 >
-> **2. [财经夜行线1217丨年末超级央行周来袭 多家央行利率决议密集落地 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tLW4xX1FRbjBLMmxBaHFjeW9BRlQwYVBXeGxhTXpPWllnSG50elAwUUwxNVpaZW5pUmgyZjBUSmJiUU1FX0dxMFQ0d3BRMHpKMnFJcg?oc=5)**
+> **6. [Polymarket遭遇诉讼潮 预测市场陷治理困局 - 财新](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5BVEpLQXFwVjNWQ2xkTjJfWVlWTFFQQ2xhWUk1Njd1Ty1WSnhBdFZ1eHg0aFBYdS1GeHdlV05GLUIyWnJ1VUp0dVMwbEEydWdrZEJ5MURhWEwyWFpSVDg1Mw?oc=5)**
+> <small>财新 · 国内 · 08:02</small>
+> Polymarket遭遇诉讼潮 预测市场陷治理困局 财新
+>
+> **7. [财经夜行线1217丨年末超级央行周来袭 多家央行利率决议密集落地 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE0tLW4xX1FRbjBLMmxBaHFjeW9BRlQwYVBXeGxhTXpPWllnSG50elAwUUwxNVpaZW5pUmgyZjBUSmJiUU1FX0dxMFQ0d3BRMHpKMnFJcg?oc=5)**
 > <small>第一财经 · 国内 · 23:03</small>
 > 财经夜行线1217丨年末超级央行周来袭 多家央行利率决议密集落地 第一财经
 >
-> **3. [Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic](https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html)**
-> <small>NYTimes Business · 国际 · 10:41 · `可能需订阅`</small>
-> The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.
+> **8. [Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html)**
+> <small>NYTimes Business · 国际 · 06:19 · `可能需订阅`</small>
+> Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.
 >
-> **4. [A股四大指数集体高开，市场逾4600股上涨 - 第一财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HTXFnM2N6ajNfQnA3aHNqa1BMZV9NWVlRVnlmRVA0aEwxYmJwNzNJM0c0a3VkanQzSnFhRDBjckI1YW9ielFHS3VNcWoyMDA5?oc=5)**
-> <small>第一财经 · 国内 · 09:35</small>
-> A股四大指数集体高开，市场逾4600股上涨 第一财经
+> **9. [A股市场弱势整理 后市如何预期？ - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TWE1RMEhvM0ZYZE05dm45bXY2cC0zZWZ5MExRRTlDRHQ5T3dtR1g1MU5jX21tYS1nVUItcllxOXdUaTBEMFk4WU02MmJObGtOVHZyOQ?oc=5)**
+> <small>第一财经 · 国内 · 05:53</small>
+> A股市场弱势整理 后市如何预期？ 第一财经
 >
-> **5. [芯片亦宏观 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0ZE5DbldnTjVxNHJYR09lY2hSbUhSYkNTZUZxZzB6Rms5YWlyR1JTclRMTzJ0LThNOHJ3QnZKUV9QdjRycURjTnJ4ZDBuVk9OMXdvODJZem1tcmlURWYwaHZn?oc=5)**
-> <small>财新 · 国内 · 09:47</small>
-> 芯片亦宏观 财新
->
-> **6. [Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk](https://www.nytimes.com/2026/12/16/business/bread-recall-aluminum-flowers-foods.html)**
-> <small>NYTimes Business · 国际 · 21:50 · `可能需订阅`</small>
-> Flowers Foods, the owner of brands including Dave’s Killer Bread, Great Value and Nature’s Own, issued recalls covering 36 of its products after pieces of aluminum were found in some loaves.
->
-> **7. [New York Fed President Williams points to more rate hikes, cites AI's impact](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html)**
-> <small>CNBC Finance · 国际 · 04:34</small>
-> Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.
->
-> **8. [金融市场里的语言时差｜奇行怪记 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WRGpQMzFxdi1LYzBhUXl0NENIT3BHMDVXS0Ribm9rRVEwS1RrallIZ1VxUGN2TGFldnVxQ2lmV3JUS3lBZmIwVzlpaFJRemh5TFBnb0l0ekFfc0d1d3VSODVn?oc=5)**
-> <small>财新 · 国内 · 10:57</small>
-> 金融市场里的语言时差｜奇行怪记 财新
->
-> **9. [Anthropic rolls out dictation tool for desktop, expands language support - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxOSjZFbFN3SkxqbFZLclZWam5sa3JaYmdJcWMxZGtYOE4xOTJxU2Uxb0hJYUdVUkxkUl9wMXhhV0FyNElyZldRb1JqNG1wYUx2WEh2YWRDMndicXlOazdsOGxma0Z4OTdvOWVCaHd4cXJXZHRkWGE4T292aGZVY1hJWmlHdXFEWXdvaTN5YktwTjVWTlZrcWQ1cnZuX1JYVWJXQllScmxNZWNNSkhodWU5b1k4bXQ?oc=5)**
-> <small>Reuters · 国际 · 02:05</small>
-> Anthropic rolls out dictation tool for desktop, expands language support Reuters
->
-> **10. [UK regulator apologises after scrapping car finance redress scheme - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPM1dSY1ZnTXNXd2lkNW9VWG4xVlR1XzlzVHEzZHdTaWVaQlJhTWY0Sm1xWjhTNHg1Zmt3WlZXUUNFU2NwcnpqM0MxaW0tMHJHVXJFRmNORk5Yd1JkRlBnd1haT0NYTDdEZWlDVUJxaERZZTNYcmtoRy03ZnJqSHpqN29FclM?oc=5)**
-> <small>Financial Times · 国际 · 13:01 · `可能需订阅`</small>
-> UK regulator apologises after scrapping car finance redress scheme Financial Times
+> **10. [Inside Colossal Biosciences’ Push to Revive Extinct Species](https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html)**
+> <small>NYTimes Business · 国际 · 23:35 · `可能需订阅`</small>
+> Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.
 >
 
 > [!example] 科技 / AI
 > 10/10 · 国内 4 / 国际 6
 >
-> **1. [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)**
+> **1. [The shocking methane math of the data center boom](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)**
+> <small>MIT Technology Review · 国际 · 18:00</small>
+> In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or…
+>
+> **2. [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/)**
 > <small>MIT Technology Review · 国际 · 21:30</small>
 > For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many…
 >
-> **2. [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/)**
-> <small>MIT Technology Review · 国际 · 19:00</small>
-> Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international…
+> **3. [CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?](https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html)**
+> <small>NYTimes Technology · 国际 · 19:54 · `可能需订阅`</small>
+> CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.
 >
-> **3. [Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html)**
+> **4. [Lutnick Obfuscates Over Ways Megaspeed Was Blocked From Chips](https://www.nytimes.com/2026/12/17/technology/lutnick-testimony-nvidia-chip-sales-china.html)**
 > <small>NYTimes Technology · 国际 · 06:29 · `可能需订阅`</small>
 > The commerce secretary claimed in testimony that Nvidia’s internal measures to block sales to the data center company were as good as government action. Senators didn’t buy it.
 >
-> **4. [Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China](https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html)**
-> <small>NYTimes Technology · 国际 · 03:22 · `可能需订阅`</small>
-> Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.
+> **5. [Chinese researcher uses OpenAI’s new model to find cracks in encryption - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVVIdmptS3RDX3RzaGZ0OEE5T0g1MlhQRWVlcWEwZEVCN3k5bC1HZTBFZ2xBUk1MSFl0V212bEZoSWdEZkRQODZCRHEzMU81OXRVLWtXb1hoVllHR1lxenlQMHUzZ2xDdGROa1ByRXU2NnN1ZDhpdnVGUTNtdmFoZFdxSE8?oc=5)**
+> <small>Financial Times · 国际 · 02:27 · `可能需订阅`</small>
+> Chinese researcher uses OpenAI’s new model to find cracks in encryption Financial Times
 >
-> **5. [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law)**
-> <small>The Verge · 国际 · 10:01</small>
-> To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills wh…
+> **6. [ChatGPT’s Skydive voice control is now on Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)**
+> <small>The Verge · 国际 · 07:04</small>
+> OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affo…
 >
-> **6. [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)**
-> <small>The Verge · 国际 · 08:37</small>
-> From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would pro…
->
-> **7. [刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVTNudTJKeVBmMC1DVl9OYUF5RUxSbFRMUVRmMDk0d1dJVlFuR2p0MXM2RlFYb1BKSmpvd3ppTGlJTE1PVkxIWnhlRHhqdw?oc=5)**
-> <small>36氪 · 国内 · 17:36</small>
-> 刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发 36氪
+> **7. [具身公司的城墙会被大模型“冲垮”吗？ - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE82SVE3bzdVLUpzNklFblpuWTkzeEpYUVVESVhPMnNid0tYSDc0aHFyd2ZsTDE4RUxTV3lRLVZUQlMxMUlSNEFoUmpWUDE3dw?oc=5)**
+> <small>36氪 · 国内 · 04:09</small>
+> 具身公司的城墙会被大模型“冲垮”吗？ 36氪
 >
 > **8. [从“人适应床”到“床适应人”：舒达首发「AI 睡眠世界模型」，开启具身智能卧室新纪元 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tM29IZnJVOUhTZEgyMEhNb0lEeFR5R1VZbGtseldhUGtMLVViZWZxLVdNZExVODJZMWNsdGFrMnRrTjJCLVpsc2xtMlUzQQ?oc=5)**
 > <small>36氪 · 国内 · 21:03</small>
@@ -94,51 +94,47 @@
 >
 
 > [!tip] 私募股权 / 投资市场
-> 10/10 · 国内 4 / 国际 6
+> 9/10 · 国内 7 / 国际 2
 >
 > **1. [Deal Roundup: Washington Harbour Partners acquires Foxtrot, Banner Capital snaps up Seaway Plastics](https://www.altassets.net/private-equity-news/deal-roundup-washington-harbour-partners-acquires-foxtrot-banner-capital-snaps-up-seaway-plastics.html)**
 > <small>AltAssets · 国际 · 20:06</small>
 > Washington Harbour Partners today announced an acquisition of Foxtrot Professional Services, a global enterprise AI engineering firm founded by Palantir veterans. The partnership will accelerate Foxtrot’s ability to help commercial and fed…
 >
-> **2. [投资人困在退出里：手握20亿，不敢投热门 - 投中网](https://news.google.com/rss/articles/CBMibEFVX3lxTE5Nc2lZbWM5dXVNQ3Z5ckVqejVJdmtFU2ZNdlhXYmpHOV9ZMHpOSWVCNUtTOXE3NFZIdXBxRDFZb1h4OEItS1d5YkoxZ05MSWMtWDh0UVM1VVZGZnpWWWdxeTZSRHpqZHo3SUdpVA?oc=5)**
-> <small>投中网 · 国内 · 14:15</small>
-> 投资人困在退出里：手握20亿，不敢投热门 投中网
+> **2. [星能玄光完成超10亿元A轮融资 - 投中网](https://news.google.com/rss/articles/CBMibkFVX3lxTFBaclhEYXlqOGxSNkZBUGhHQ0RGempCVXBVcVdxOFJ3aXhkWktWbDRueF84TUFpb3BxUktLVUswX21SeUJnZ2pJYjZQQTBCWUU0SFJSWjA3RzlQR2U2Nmg4ajJWbVhKV2NPVTAwanJB?oc=5)**
+> <small>投中网 · 国内 · 09:52</small>
+> 星能玄光完成超10亿元A轮融资 投中网
 >
-> **3. [诺宇医药完成近3亿元B轮及B+轮融资 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE14MjRiT2VlRjloaHV1MEk3WG03bUF5SlNuQUZNek1HdTFUTlhrem8wYW5MQ0FSVkIzcEs2REZabmk1dE1hQjJWR1RjUnl3RDlpNS1xU3FmQTc1M0hMYkdOOEpFZm55TmVoUWp3?oc=5)**
-> <small>投中网 · 国内 · 10:23</small>
-> 诺宇医药完成近3亿元B轮及B+轮融资 投中网
+> **3. [「OceanBase」首轮融资超40亿元，鼎晖PE领投 - 投中网](https://news.google.com/rss/articles/CBMia0FVX3lxTE83WjZETm81R0hFdWNTV3ptRU1KUWFXa1hveEZXaXBPWWlpb0VkSHJCNlhLZTB1UzRCZmFPaU1NQkJrRFdDTkZzRTdacWRFdk56eGVqOGpmR3FVOUgtME4tcXRHVFc2TkswbzhN?oc=5)**
+> <small>投中网 · 国内 · 10:13</small>
+> 「OceanBase」首轮融资超40亿元，鼎晖PE领投 投中网
 >
-> **4. [Warburg Pincus, founding family offer to take OrbusNeich private at $740 million valuation - Reuters](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUhfaEtfNWNHTllzR2RPb1R3T29oUDJmRlZYQmdobE82cWU1Rkp4TkZHOGZ3NjdiZXNIb3I4R2g0dG4xeTM2dlVrdm5jU2hsS0xjeFpjd2ExYnRLS2VEMnJWV0hCMDEyNVI1bWJjdkxpTWpHYTlIZXpMc3lBa2YyY1BXWlRjbXVGRGdjX3ZGVXRGN3E0SG41YVZSSVNSVDJEMWVJR0NsTHM4R0R4aVNDSlhySmNfQkd2bUN0U183ZVhFSENVRDFnRXdwX0xxQQ?oc=5)**
-> <small>Reuters · 国际 · 03:22</small>
-> Warburg Pincus, founding family offer to take OrbusNeich private at $740 million valuation Reuters
+> **4. [36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资 - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBVRE9ZZS1sOGpHSUdveXNiaDU1Y3JoM0NHWXpTeVZHU2lSNUttNTV0UFJRbWhXdkx1RGNlZVdCZ3RlSWowZV9TMzVmMkxWdw?oc=5)**
+> <small>36氪 · 国内 · 23:47</small>
+> 36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资 36氪
 >
-> **5. [Breakingviews - COMMENTARY: Melrose buyout needs more fuel to properly fly - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxQLW94SXBISFZzM0cyd0pHWnNDak42TFlrckdLZmp0OFJGNUU2Z19WTndKMVNLelV2YV9JLVl5cWp1emtLTXNzbWlQT1dGNkpWQi1Ra0ljRGdRWGM5NUlNV21naDdCdE1CakRDUUJYTjNtcHUzU1RBR3F0bHJrMVE5R2ZqT3ZNUjlwbFl1enJEdWFYdkRYX0RSSjlDb0tNaExMOEZNbG84OA?oc=5)**
-> <small>Reuters · 国际 · 22:19</small>
-> Breakingviews - COMMENTARY: Melrose buyout needs more fuel to properly fly Reuters
+> **5. [Deal Roundup: GI Partners signs agreement to sell Aras, P5 Infra concludes acquisition of Hudson Tank Terminal](https://www.altassets.net/premium/deal-roundup-gi-partners-signs-agreement-to-sell-aras-p5-infra-concludes-acquisition-of-hudson-tank-terminal.html)**
+> <small>AltAssets · 国际 · 19:56</small>
+> GI Partners, a leading private investment firm, today announced the signing of a definitive agreement to sell Aras, a provider of digital thread solutions for product lifecycle management, and engineering AI, to Renesas Electronics Corpora…
 >
-> **6. [Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival - Bloomberg](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaEhXc3V0VG9seHR0eW1LVmhVVl83YjJSMC1CUEV3blpMa1NhQ295c0ZrOU5vendDSnJmSkROMHZYQmJGdFdqMkVzclZKcU5GOWpvc1pOSnNqSEw5V3lnMVRYVXpaM2xuSVczTTZlQWhUN1BUWEpwLURiR3kydjBDOGlDSDFzSmcwU0lkVk5UdmdpYlp0MktRUjRvWVh3T1NBNFJYU1pHOXpManhkVzM4?oc=5)**
-> <small>Bloomberg · 国际 · 21:00 · `可能需订阅`</small>
-> Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival Bloomberg
->
-> **7. [Deal Roundup: RBC acquires Yarra Capital Management, Brown Gibbons Lang sells energy firm Warren](https://www.altassets.net/premium/deal-roundup-rbc-acquires-yarra-capital-management-brown-gibbons-lang-sells-energy-firm-warren.html)**
-> <small>AltAssets · 国际 · 19:46</small>
-> Royal Bank of Canada announced it has completed the acquisition of Yarra Capital Management, an award-winning active asset manager that specializes in Australian fixed income, Australian equities and alternative investment solutions. Yarra…
->
-> **8. [Watchdog warns private equity not to interfere in auditors’ work - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxPTnJFNndtYTY4Q1pwNmtNbHFCVS11TWpocjNRdzhRYnRwTnczTEZzUWNWZXN5ZjlnNjRzMjRPLWJnb252M09qSlZsOWxkNkh1c2xpMHc3MFg1ckEyY1JGUjNQWWRtRUhrY1lMdERKMFAwVFFFNFdkWXd0YUtadkpMdDNtWEg?oc=5)**
-> <small>Financial Times · 国际 · 15:00 · `可能需订阅`</small>
-> Watchdog warns private equity not to interfere in auditors’ work Financial Times
->
-> **9. [配套超4万台灵巧手，华威科完成数亿元B轮融资：以“IDM+TIP”打造物理AI触觉基础设施 - 创业邦](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUY2VickhDanhIYWdCaExnOGtXWEpidGF4dHBIbVJDSzZ6eFUyTk5Ec3d3QWVxOE1KNTNJNVYwcmJBWXI1STR6bmNqOTBldW1z?oc=5)**
+> **6. [配套超4万台灵巧手，华威科完成数亿元B轮融资：以“IDM+TIP”打造物理AI触觉基础设施 - 创业邦](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUY2VickhDanhIYWdCaExnOGtXWEpidGF4dHBIbVJDSzZ6eFUyTk5Ec3d3QWVxOE1KNTNJNVYwcmJBWXI1STR6bmNqOTBldW1z?oc=5)**
 > <small>创业邦 · 国内 · 16:00</small>
 > 配套超4万台灵巧手，华威科完成数亿元B轮融资：以“IDM+TIP”打造物理AI触觉基础设施 创业邦
 >
-> **10. [【首发】完成数亿元融资，拓领博泰发展进入快车道 - 动脉网](https://news.google.com/rss/articles/CBMiR0FVX3lxTE03MzNJdFZ1U01OQVBhUjdhOURNbnJLMGtjNkVyTE55dkdHbFhfRThTVmVGTzFFYWZ2RnJvV01mNlEzQUhzREpv?oc=5)**
+> **7. [京东方背后的光刻胶供应商，启动IPO - 36氪](https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwV1d5SFJ4YWhMdmJWbUtQUFl0emNzTzUxRE9qRlJCUW1Ra2xfbmY3bnNDc2d4ZG9wWkJsNlc2LW81bVY1dkMxV1haeS1Mdw?oc=5)**
+> <small>36氪 · 国内 · 03:33</small>
+> 京东方背后的光刻胶供应商，启动IPO 36氪
+>
+> **8. [【首发】完成数亿元融资，拓领博泰发展进入快车道 - 动脉网](https://news.google.com/rss/articles/CBMiR0FVX3lxTE03MzNJdFZ1U01OQVBhUjdhOURNbnJLMGtjNkVyTE55dkdHbFhfRThTVmVGTzFFYWZ2RnJvV01mNlEzQUhzREpv?oc=5)**
 > <small>动脉网 · 国内 · 08:00</small>
 > 【首发】完成数亿元融资，拓领博泰发展进入快车道 动脉网
 >
+> **9. [融资丨“AI＋合成生物”公司博辉合生成立一年连获两轮融资，累计融资过亿元 - 创业邦](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNlhYSXQ2UzhtNFhQV0VMMDQtX2VhOG1MMGpCamJ6a1dUODJWV0xpVDBrMDNhQWpkbS14VDZkQzhuVWdoQ2xLSnY1d3cxTkF0?oc=5)**
+> <small>创业邦 · 国内 · 09:50</small>
+> 融资丨“AI＋合成生物”公司博辉合生成立一年连获两轮融资，累计融资过亿元 创业邦
+>
 
 > [!warning] 抓取失败但不影响成稿的来源
-> 36氪 (ParseError)、PE Hub (ParseError)、Private Equity International (ParseError)、Buyouts (ParseError)、Google News China PE Deals (HTTPError)、Google News China PE Exits (HTTPError)、Google News China Exit Simple (HTTPError)
+> 36氪 (ParseError)、PE Hub (ParseError)、Private Equity International (ParseError)、Buyouts (ParseError)、Google News Global PE (HTTPError)、Google News China Fundraising Simple (HTTPError)、Google News China Exit Simple (HTTPError)
 
 #daily-news
 <!-- daily-news-digest:end -->
