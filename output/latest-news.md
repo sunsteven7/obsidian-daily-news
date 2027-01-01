@@ -1,8 +1,8 @@
 ---
 type: daily-news
-date: 2026-12-31
+date: 2027-01-01
 generated: true
-generated_at: 2026-12-31T13:11:49+08:00
+generated_at: 2027-01-01T13:35:51+08:00
 categories:
   - finance
   - tech-ai
@@ -24,41 +24,41 @@ tags:
 > <small>财新 · 国内 · 07:00</small>
 > 港股IPO“临门叫停”频现 公开认购火爆为何仍难发行？ 财新
 >
-> **2. [债券评级虚高可被注销备案 证监会收紧评级机构监管 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wQjEyQkhySWlOMl9kSElTV0x0Q21Gd0tyTHRBNmRQakQzOGdVSVN0VHFORm5tU25KUVdhNHZJM2I4Rks3bXNRX2VuVWllRHgzaUpDSVlnbmtOV3F5cVZkQUxR?oc=5)**
-> <small>财新 · 国内 · 15:45</small>
-> 债券评级虚高可被注销备案 证监会收紧评级机构监管 财新
->
-> **3. [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)**
+> **2. [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html)**
 > <small>CNBC Finance · 国际 · 03:54</small>
 > Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.
 >
-> **4. [Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com](https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5)**
-> <small>Bloomberg.com · 国际 · 12:28 · `可能需订阅`</small>
-> Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap Bloomberg.com
->
-> **5. [The Obscure Federal Program That May Shape the Future of U.S. Science](https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html)**
+> **3. [The Obscure Federal Program That May Shape the Future of U.S. Science](https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html)**
 > <small>NYTimes Business · 国际 · 21:25 · `可能需订阅`</small>
 > X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.
 >
-> **6. [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html)**
-> <small>CNBC Finance · 国际 · 03:40</small>
-> The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.
+> **4. [Australia’s Economy Is Faltering and Fears of Recession Are Growing](https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html)**
+> <small>NYTimes Business · 国际 · 13:00 · `可能需订阅`</small>
+> Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.
 >
-> **7. [The Fed, A.I. and Other Big Questions for 2027](https://www.nytimes.com/2026/12/30/business/dealbook/fed-ai-big-questions-2027.html)**
-> <small>NYTimes Business · 国际 · 20:16 · `可能需订阅`</small>
-> How high will interest rates go? Will artificial intelligence upend the job market and digital security? Here’s what DealBook will be watching.
+> **5. [Wild swings in metals markets leave traders bracing for turbulence ahead - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5)**
+> <small>Financial Times · 国际 · 13:01 · `可能需订阅`</small>
+> Wild swings in metals markets leave traders bracing for turbulence ahead Financial Times
 >
-> **8. [Wall Street banks shrug off IPO trading weakness with fee bonanza - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHk2ZXllbFEwTXJvMlFxamRGVjZPNzFJOTZGTXdTaTVFeEdBOWJuR0hTMTU1X1h0SmJqN0w4RHhMUGFWS2ZyTFhVUkhGWTdVVjd1ZFA0NDluX2U4U19TRFJCTEk3ZWNBQUdCX2xFbkIyT3h2dVRzdlc0QmExbldtMWQtTkU?oc=5)**
+> **6. [Wall Street banks shrug off IPO trading weakness with fee bonanza - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHk2ZXllbFEwTXJvMlFxamRGVjZPNzFJOTZGTXdTaTVFeEdBOWJuR0hTMTU1X1h0SmJqN0w4RHhMUGFWS2ZyTFhVUkhGWTdVVjd1ZFA0NDluX2U4U19TRFJCTEk3ZWNBQUdCX2xFbkIyT3h2dVRzdlc0QmExbldtMWQtTkU?oc=5)**
 > <small>Financial Times · 国际 · 22:00 · `可能需订阅`</small>
 > Wall Street banks shrug off IPO trading weakness with fee bonanza Financial Times
 >
-> **9. [港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 - 第一财经](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PT004LU5RMm12RmJMVHFfR2pFYWJqdjVDXzhNanF0QU1XVWNpelpvWThIX00zeWdSX1N6b19fMWgycjFDRDVVb19qZXFxWGk3WVE?oc=5)**
+> **7. [晓数点｜一图回顾2026年A股大事记 - 第一财经](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wWERtaWRfTml0WUZVS0Y1d0J0YWhTS1BfMmp5R2JnRGF1VVE1QkEweFR4aEowazBVSGxBeHhlRGtOWVowRXlPbDBERklqOGFyS2ww?oc=5)**
+> <small>第一财经 · 国内 · 21:29</small>
+> 晓数点｜一图回顾2026年A股大事记 第一财经
+>
+> **8. [港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 - 第一财经](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PT004LU5RMm12RmJMVHFfR2pFYWJqdjVDXzhNanF0QU1XVWNpelpvWThIX00zeWdSX1N6b19fMWgycjFDRDVVb19qZXFxWGk3WVE?oc=5)**
 > <small>第一财经 · 国内 · 10:09</small>
 > 港股今年首个餐饮股挂牌！袁记食品从5平米小店逆袭 靠“猪价红利”能走多远？︱港股直通车 第一财经
 >
-> **10. [第一财经2026年度十佳人文图书 - 第一财经](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RNFJqbzN2dmpvdkhuWkxpUkg0eGgwdVhFVHhiMXVkOVlhN3dsU21xa2VUZzdWVVVGajhycjFrM3N1MXpWZWtWQURJRm1zbDZi?oc=5)**
-> <small>第一财经 · 国内 · 07:31</small>
-> 第一财经2026年度十佳人文图书 第一财经
+> **9. [Prediction market traders are split on rate outlook for 2027](https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html)**
+> <small>CNBC Finance · 国际 · 03:47</small>
+> Traders see similar odds that the bank raises rates by exactly 25, 50 or 75 basis points next year.
+>
+> **10. [AI攻击银企直联，风险如何应对 - 财新](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtd0lUdFllQnRDb3pMdHk3UU1jVFgtZjlvTU9IOGV2bm0zaExSWWEySEo2ZmtDb1FFemc3TkRIYUJNcWFqV3M3NGFVQVpIaUJjYkV6UHJ6YlNuOWJQaFg5TFFB?oc=5)**
+> <small>财新 · 国内 · 09:53</small>
+> AI攻击银企直联，风险如何应对 财新
 >
 
 > [!example] 科技 / AI
@@ -80,17 +80,17 @@ tags:
 > <small>The Verge · 国际 · 22:28</small>
 > The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports that Google is worki…
 >
-> **5. [Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show - Reuters](https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGEtejJNeHlDd2I2clJMakdCaHlLWFFtdW95UnNzR1pEelU0cUYwbWZqUHJLZ3pGWUpnNWRBTTlIS1ZRZ1UzVVlZeENWWFhzM1E1TVU3dlE3Y05mdUN6ZHgzeXRSXzVaOVdHc2tUNEw0bW9sXzJXYkppOHU1TjF5R0UyVWZ2RkQ1OWtwQno0dDd4ZXRiVmE5Rjk0NlB0UnNJRTU5VlI3a1JOMEpCdUw4OTE4bzJyR09YbWpLd0VDT01jLXYwM1E1UjBkaw?oc=5)**
-> <small>Reuters · 国际 · 01:07</small>
-> Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show Reuters
->
-> **6. [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
+> **5. [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
 > <small>TechCrunch · 国际 · 00:05</small>
 > Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.
 >
-> **7. [Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)**
-> <small>TechCrunch · 国际 · 05:24</small>
-> Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company i…
+> **6. [How China’s illicit Nvidia chip trade intersects with its AI industry - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5)**
+> <small>Financial Times · 国际 · 13:01 · `可能需订阅`</small>
+> How China’s illicit Nvidia chip trade intersects with its AI industry Financial Times
+>
+> **7. [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)**
+> <small>TechCrunch · 国际 · 02:30</small>
+> From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
 >
 > **8. [A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang](https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html)**
 > <small>NYTimes Technology · 国际 · 10:43 · `可能需订阅`</small>
@@ -120,29 +120,29 @@ tags:
 > <small>财新 · 国内 · 07:00</small>
 > 港股IPO“临门叫停”频现 公开认购火爆为何仍难发行？ 财新
 >
-> **4. [卫蓝新能源完成约20亿元Pre-IPO轮融资 - 财新](https://news.google.com/rss/articles/CBMiZEFVX3lxTE10ejhCZ2RvU0hGMGNtYnk1a1phS3RtOWlGOVgxUWxMai1lT3h0cFM3M0hOUTBXMmJFemFFZTlKVWN2bDB6Rk4tMnV1a09OclJvM0RxX2ttVnFCTWdON0ZqWVZZeWI?oc=5)**
+> **4. [Carlyle teams up with GPI founder Manzana's FM to take Italian firm private - Reuters](https://news.google.com/rss/articles/CBMixgFBVV95cUxObVR4VjRINkZMai1wWkJRMzFzczVOSWhGVTZVN3ZZZFlxb2d6djRkTi1Nb3RsV1BELVoySW1vZHJHQWc4UDRwOGEzOWNWbzRrTFVrWm1pS0xUa3B0TzJINVFRQlJHYmpVMkdnQTBsM2g4V0thX3VUSmhTUGg5bnpnbzkwWnF5SzhwYmpCUEp1NFdRNmxNUHAySHY4b1NvcVhJNmxYNVNaMTFLdWIzNlMwa2ZuazkzZ2xHd2dJdXQzcngyRndMSVE?oc=5)**
+> <small>Reuters · 国际 · 01:43</small>
+> Carlyle teams up with GPI founder Manzana's FM to take Italian firm private Reuters
+>
+> **5. [Breakingviews - COMMENTARY: Private equity will become the face of AI backlash - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2E1Z2pRM0lqREFpM1ptWEZLVTM4a2F1MUxYNGdsSHpwUE1ZUkpUZTRJVEUwR01mNW1CR3NsY1gxVjlMQUtCMlk5a1pxa2gxZ0JsMVhCUHpvcG5ET2h2bXY2YWlzcG9BU3l2WnIzLVJMblloSlpZTzlZYnR5U2VpTlFsYkJpaWs4ajhCSkxkV096QTI3cHBiWEpRWE9SQ0VfbGNoSHRYWQ?oc=5)**
+> <small>Reuters · 国际 · 15:01</small>
+> Breakingviews - COMMENTARY: Private equity will become the face of AI backlash Reuters
+>
+> **6. [卫蓝新能源完成约20亿元Pre-IPO轮融资 - 财新](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1VHdYVGNPVFpyQTlyWmlUcmFULURUODR5ZExWYmRwZV93QXdmaGZhLWUyS1lOaGFGeFBZUHFKU09wVjZmZ3pqRXJxbUhCdGpLam9ISjdsYWlnTzh3S05IRU9hejVlMWc?oc=5)**
 > <small>财新 · 国内 · 18:36</small>
 > 卫蓝新能源完成约20亿元Pre-IPO轮融资 财新
 >
-> **5. [未来20·2026 A股上市公司成长力年会活动现场精彩回顾 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NeEdOcnlZZGpYMmZNcW53T2tGd3RqVV9RY3FhdFBNV2h6TzRjNnV2aF9SNzRxWjJPZFFuTHAxVFlVMEhOQjdSeXNrSUphQlVsRDByVQ?oc=5)**
+> **7. [未来20·2026 A股上市公司成长力年会活动现场精彩回顾 - 第一财经](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NeEdOcnlZZGpYMmZNcW53T2tGd3RqVV9RY3FhdFBNV2h6TzRjNnV2aF9SNzRxWjJPZFFuTHAxVFlVMEhOQjdSeXNrSUphQlVsRDByVQ?oc=5)**
 > <small>第一财经 · 国内 · 13:05</small>
 > 未来20·2026 A股上市公司成长力年会活动现场精彩回顾 第一财经
 >
-> **6. [Private equity is coming for your pension pot - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5)**
+> **8. [Private equity is coming for your pension pot - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5)**
 > <small>Financial Times · 国际 · 13:46 · `可能需订阅`</small>
 > Private equity is coming for your pension pot Financial Times
 >
-> **7. [Biggest hedge funds thrive in banner fundraising year for sector - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhlQTFpVUZxdGxrbjd3a3p0QThyY1pPT0tTNU1wTXEyVUl1SGRNN2xZY0gwa3B0WVRrQkZON25UaUlmbno1N210NmJEVFJibVc0SlpIZ1ZsWGFIVC1DQVcydElQeWdSd1ZLR2hYMkh2QVNpRnluV0JJTEZnbF9zeVNBT1o?oc=5)**
+> **9. [Biggest hedge funds thrive in banner fundraising year for sector - Financial Times](https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhlQTFpVUZxdGxrbjd3a3p0QThyY1pPT0tTNU1wTXEyVUl1SGRNN2xZY0gwa3B0WVRrQkZON25UaUlmbno1N210NmJEVFJibVc0SlpIZ1ZsWGFIVC1DQVcydElQeWdSd1ZLR2hYMkh2QVNpRnluV0JJTEZnbF9zeVNBT1o?oc=5)**
 > <small>Financial Times · 国际 · 13:01 · `可能需订阅`</small>
 > Biggest hedge funds thrive in banner fundraising year for sector Financial Times
->
-> **8. [Large cross-border deals in India's financial sector in last two years - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVxcWN3Q2U4bXhPcGVMaGFTSVZFMjhjYkN3MmdiM20xSzhnUEJLWU1tbEU1enZKWGVLTVdHeUVzbmM1aUhZR3kwakVHRlh4U0p5X0QzU2ZzUjlBUXh5ZW1tR0tJNHN1YnUwdEdYbF9xNy1TT3NoLWV6U1lEQktoNmM5NE8xcng2eXlWN1ExNXM2QmxLZDhEdzhRcUZsV2FoZFY2cUNqWGwtZw?oc=5)**
-> <small>Reuters · 国际 · 12:08</small>
-> Large cross-border deals in India's financial sector in last two years Reuters
->
-> **9. [Investors eye space as extension of AI infrastructure bets​ - Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5)**
-> <small>Reuters · 国际 · 01:45</small>
-> Investors eye space as extension of AI infrastructure bets​ Reuters
 >
 > **10. [【首发】凯普生物、艾德生物联合领投，赛陆完成近3亿元B轮融资 - 动脉网](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XcnhhRWx4a3V2SXlNSm1sa1FVS2pBNHQ4WnphanpmMWN4bUx4eGNLVTlNVENVTDBBOHVXcXViZGs2bThGTWNn?oc=5)**
 > <small>动脉网 · 国内 · 08:00</small>
